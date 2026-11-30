@@ -70,9 +70,9 @@
         >
         <nav
           aria-label="Main"
-          class="flex items-center gap-5 text-sm text-zinc-500 dark:text-zinc-400"
+          class="flex items-center gap-1 text-sm text-zinc-500 dark:text-zinc-400"
         >
-          <ul class="hidden items-center gap-5 sm:flex">
+          <ul class="mr-3 hidden items-center gap-5 sm:flex">
             <li>
               <a
                 href="#experience"
@@ -95,6 +95,16 @@
               >
             </li>
           </ul>
+          <button
+            id="snow-toggle"
+            type="button"
+            hidden
+            class="rounded-md p-2 transition-colors hover:text-zinc-900 aria-pressed:text-zinc-900 dark:hover:text-white dark:aria-pressed:text-white"
+            aria-label="Turn off snow"
+            aria-pressed="true"
+          >
+            <svg aria-hidden="true" focusable="false" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M3.34 17L20.66 7M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.6 10.3l3.4-.9-.9-3.4M17.9 18l-.9-3.4 3.4-.9M3.6 13.7l3.4.9-.9 3.4M17.9 6l-.9 3.4 3.4.9"/></svg>
+          </button>
           <button
             id="theme-toggle"
             type="button"
@@ -468,7 +478,11 @@
     <footer
       class="mx-auto max-w-2xl px-6 pb-12 text-sm text-zinc-500 dark:text-zinc-400"
     >
-      <p>&copy; 2026 John Simmon Abastas</p>
+      <p>
+        &copy; 2026 John Simmon Abastas<span id="holiday-note" hidden>
+          · Happy holidays ❄</span
+        >
+      </p>
     </footer>
 
     <script>
@@ -490,5 +504,6 @@
         syncLabel();
       });
     </script>
+    <script src="./assets/snow.js" defer></script>
   </body>
 </html>
