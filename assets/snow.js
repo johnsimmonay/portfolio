@@ -13,6 +13,10 @@
   try { saved = localStorage.getItem("snow"); } catch (e) {}
   var enabled = saved ? saved === "on" : !reduceMotion;
 
+  // Wreath around the profile photo
+  var wreath = document.getElementById("wreath");
+  if (wreath) wreath.removeAttribute("hidden"); // SVG has no .hidden property
+
   // Holiday greeting in the footer
   var note = document.getElementById("holiday-note");
   if (note) note.hidden = false;
@@ -37,29 +41,53 @@
     canvas.width = w * dpr;
     canvas.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    var count = Math.round(Math.min(70, Math.max(25, (w * h) / 18000)));
+    var count = Math.round(Math.min(45, Math.max(18, (w * h) / 26000)));
     while (flakes.length < count) flakes.push(makeFlake(true));
     flakes.length = count;
   }
 
   function makeFlake(anywhere) {
-    var r = 0.8 + Math.random() * 2;
+    var r = 3 + Math.random() * 4.5; // arm length in px
     return {
       x: Math.random() * w,
       y: anywhere ? Math.random() * h : -5,
       r: r,
-      speed: 12 + r * 14 + Math.random() * 10, // px per second
+      speed: 14 + r * 5 + Math.random() * 10, // px per second
+      angle: Math.random() * Math.PI,
+      spin: (Math.random() - 0.5) * 0.8, // radians per second
       drift: Math.random() * Math.PI * 2,
       sway: 8 + Math.random() * 14,
-      alpha: 0.35 + Math.random() * 0.5,
+      alpha: 0.4 + Math.random() * 0.45,
     };
+  }
+
+  // Six-armed snowflake with a small V branch on each arm
+  function drawFlake(x, y, r, angle, color) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(angle);
+    ctx.strokeStyle = color;
+    ctx.lineWidth = Math.max(0.8, r / 6);
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    for (var k = 0; k < 6; k++) {
+      ctx.moveTo(0, 0);
+      ctx.lineTo(0, -r);
+      ctx.moveTo(0, -r * 0.55);
+      ctx.lineTo(-r * 0.28, -r * 0.8);
+      ctx.moveTo(0, -r * 0.55);
+      ctx.lineTo(r * 0.28, -r * 0.8);
+      ctx.rotate(Math.PI / 3);
+    }
+    ctx.stroke();
+    ctx.restore();
   }
 
   function frame(t) {
     var dt = last ? Math.min((t - last) / 1000, 0.05) : 0;
     last = t;
     ctx.clearRect(0, 0, w, h);
-    var color = root.classList.contains("dark") ? "255,255,255" : "148,163,184";
+    var color = root.classList.contains("dark") ? "255,255,255" : "100,116,139";
     for (var i = 0; i < flakes.length; i++) {
       var f = flakes[i];
       f.y += f.speed * dt;
@@ -69,10 +97,8 @@
         flakes[i] = makeFlake(false);
         continue;
       }
-      ctx.beginPath();
-      ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(" + color + "," + f.alpha + ")";
-      ctx.fill();
+      f.angle += f.spin * dt;
+      drawFlake(x, f.y, f.r, f.angle, "rgba(" + color + "," + f.alpha + ")");
     }
     raf = requestAnimationFrame(frame);
   }
