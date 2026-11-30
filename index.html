@@ -70,9 +70,9 @@
         >
         <nav
           aria-label="Main"
-          class="flex items-center gap-5 text-sm text-zinc-500 dark:text-zinc-400"
+          class="flex items-center gap-1 text-sm text-zinc-500 dark:text-zinc-400"
         >
-          <ul class="hidden items-center gap-5 sm:flex">
+          <ul class="mr-3 hidden items-center gap-5 sm:flex">
             <li>
               <a
                 href="#experience"
@@ -95,6 +95,16 @@
               >
             </li>
           </ul>
+          <button
+            id="snow-toggle"
+            type="button"
+            hidden
+            class="rounded-md p-2 transition-colors hover:text-zinc-900 aria-pressed:text-zinc-900 dark:hover:text-white dark:aria-pressed:text-white"
+            aria-label="Turn off snow"
+            aria-pressed="true"
+          >
+            <svg aria-hidden="true" focusable="false" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M3.34 17L20.66 7M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.6 10.3l3.4-.9-.9-3.4M17.9 18l-.9-3.4 3.4-.9M3.6 13.7l3.4.9-.9 3.4M17.9 6l-.9 3.4 3.4.9"/></svg>
+          </button>
           <button
             id="theme-toggle"
             type="button"
@@ -139,24 +149,37 @@
     <main id="main" class="mx-auto max-w-2xl px-6">
       <!-- Intro -->
       <section id="top" class="pt-16 pb-20 sm:pt-24">
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-8">
+        <div class="relative mx-auto h-52 w-52 shrink-0 sm:mx-0 sm:-ml-4">
         <img
           src="./assets/images/avatar.webp"
           alt="Portrait of John Simmon Abastas"
-          width="240"
-          height="240"
+          width="400"
+          height="400"
           fetchpriority="high"
-          class="mb-8 h-20 w-20 rounded-full bg-zinc-100 object-cover dark:bg-zinc-800"
+          class="absolute inset-4 h-44 w-44 rounded-full bg-zinc-100 object-cover dark:bg-zinc-800"
         />
-        <h1
-          class="text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl dark:text-white"
-        >
-          Backend developer building reliable APIs.
-        </h1>
-        <p class="mt-5 text-lg text-zinc-600 dark:text-zinc-400">
-          I'm John, a Computer Science graduate from Laguna State Polytechnic
-          University. I build backends with Node.js, Express and PostgreSQL,
-          from data models and auth to deployment. I'm looking for my first
-          full-time role as a junior backend or full-stack developer.
+          <svg id="wreath" hidden aria-hidden="true" focusable="false" viewBox="0 0 128 128" class="pointer-events-none absolute inset-0 h-full w-full"><ellipse cx="121.9" cy="60.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(64 121.9 60.4)"/><ellipse cx="117.9" cy="67.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(116 117.9 67.4)"/><ellipse cx="120.0" cy="64.0" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(90 120.0 64.0)"/><ellipse cx="121.7" cy="69.5" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(73 121.7 69.5)"/><ellipse cx="116.7" cy="75.8" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(125 116.7 75.8)"/><ellipse cx="119.3" cy="72.8" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(99 119.3 72.8)"/><ellipse cx="120.2" cy="78.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(82 120.2 78.4)"/><ellipse cx="114.2" cy="83.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(134 114.2 83.9)"/><ellipse cx="117.3" cy="81.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(108 117.3 81.3)"/><ellipse cx="117.2" cy="87.0" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(91 117.2 87.0)"/><ellipse cx="110.5" cy="91.5" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(143 110.5 91.5)"/><ellipse cx="113.9" cy="89.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(117 113.9 89.4)"/><ellipse cx="113.0" cy="95.1" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(100 113.0 95.1)"/><ellipse cx="105.6" cy="98.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(152 105.6 98.4)"/><ellipse cx="109.3" cy="96.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(126 109.3 96.9)"/><ellipse cx="107.5" cy="102.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(109 107.5 102.4)"/><ellipse cx="99.7" cy="104.5" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(161 99.7 104.5)"/><ellipse cx="103.6" cy="103.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(135 103.6 103.6)"/><ellipse cx="101.0" cy="108.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(118 101.0 108.7)"/><ellipse cx="92.9" cy="109.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(170 92.9 109.6)"/><ellipse cx="96.9" cy="109.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(144 96.9 109.3)"/><ellipse cx="93.5" cy="113.9" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(127 93.5 113.9)"/><ellipse cx="85.4" cy="113.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(179 85.4 113.6)"/><ellipse cx="89.4" cy="113.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(153 89.4 113.9)"/><ellipse cx="85.4" cy="117.9" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(136 85.4 117.9)"/><ellipse cx="77.4" cy="116.3" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(188 77.4 116.3)"/><ellipse cx="81.3" cy="117.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(162 81.3 117.3)"/><ellipse cx="76.7" cy="120.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(145 76.7 120.6)"/><ellipse cx="69.1" cy="117.8" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(197 69.1 117.8)"/><ellipse cx="72.8" cy="119.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(171 72.8 119.3)"/><ellipse cx="67.6" cy="121.9" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(154 67.6 121.9)"/><ellipse cx="60.6" cy="117.9" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(206 60.6 117.9)"/><ellipse cx="64.0" cy="120.0" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(180 64.0 120.0)"/><ellipse cx="58.5" cy="121.7" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(163 58.5 121.7)"/><ellipse cx="52.2" cy="116.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(215 52.2 116.7)"/><ellipse cx="55.2" cy="119.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(189 55.2 119.3)"/><ellipse cx="49.6" cy="120.2" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(172 49.6 120.2)"/><ellipse cx="44.1" cy="114.2" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(224 44.1 114.2)"/><ellipse cx="46.7" cy="117.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(198 46.7 117.3)"/><ellipse cx="41.0" cy="117.2" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(181 41.0 117.2)"/><ellipse cx="36.5" cy="110.5" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(233 36.5 110.5)"/><ellipse cx="38.6" cy="113.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(207 38.6 113.9)"/><ellipse cx="32.9" cy="113.0" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(190 32.9 113.0)"/><ellipse cx="29.6" cy="105.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(242 29.6 105.6)"/><ellipse cx="31.1" cy="109.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(216 31.1 109.3)"/><ellipse cx="25.6" cy="107.5" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(199 25.6 107.5)"/><ellipse cx="23.5" cy="99.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(251 23.5 99.7)"/><ellipse cx="24.4" cy="103.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(225 24.4 103.6)"/><ellipse cx="19.3" cy="101.0" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(208 19.3 101.0)"/><ellipse cx="18.4" cy="92.9" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(260 18.4 92.9)"/><ellipse cx="18.7" cy="96.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(234 18.7 96.9)"/><ellipse cx="14.1" cy="93.5" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(217 14.1 93.5)"/><ellipse cx="14.4" cy="85.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(269 14.4 85.4)"/><ellipse cx="14.1" cy="89.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(243 14.1 89.4)"/><ellipse cx="10.1" cy="85.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(226 10.1 85.4)"/><ellipse cx="11.7" cy="77.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(278 11.7 77.4)"/><ellipse cx="10.7" cy="81.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(252 10.7 81.3)"/><ellipse cx="7.4" cy="76.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(235 7.4 76.7)"/><ellipse cx="10.2" cy="69.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(287 10.2 69.1)"/><ellipse cx="8.7" cy="72.8" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(261 8.7 72.8)"/><ellipse cx="6.1" cy="67.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(244 6.1 67.6)"/><ellipse cx="10.1" cy="60.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(296 10.1 60.6)"/><ellipse cx="8.0" cy="64.0" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(270 8.0 64.0)"/><ellipse cx="6.3" cy="58.5" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(253 6.3 58.5)"/><ellipse cx="11.3" cy="52.2" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(305 11.3 52.2)"/><ellipse cx="8.7" cy="55.2" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(279 8.7 55.2)"/><ellipse cx="7.8" cy="49.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(262 7.8 49.6)"/><ellipse cx="13.8" cy="44.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(314 13.8 44.1)"/><ellipse cx="10.7" cy="46.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(288 10.7 46.7)"/><ellipse cx="10.8" cy="41.0" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(271 10.8 41.0)"/><ellipse cx="17.5" cy="36.5" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(323 17.5 36.5)"/><ellipse cx="14.1" cy="38.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(297 14.1 38.6)"/><ellipse cx="15.0" cy="32.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(280 15.0 32.9)"/><ellipse cx="22.4" cy="29.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(332 22.4 29.6)"/><ellipse cx="18.7" cy="31.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(306 18.7 31.1)"/><ellipse cx="20.5" cy="25.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(289 20.5 25.6)"/><ellipse cx="28.3" cy="23.5" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(341 28.3 23.5)"/><ellipse cx="24.4" cy="24.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(315 24.4 24.4)"/><ellipse cx="27.0" cy="19.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(298 27.0 19.3)"/><ellipse cx="35.1" cy="18.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(350 35.1 18.4)"/><ellipse cx="31.1" cy="18.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(324 31.1 18.7)"/><ellipse cx="34.5" cy="14.1" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(307 34.5 14.1)"/><ellipse cx="42.6" cy="14.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(359 42.6 14.4)"/><ellipse cx="38.6" cy="14.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(333 38.6 14.1)"/><ellipse cx="42.6" cy="10.1" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(316 42.6 10.1)"/><ellipse cx="50.6" cy="11.7" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(368 50.6 11.7)"/><ellipse cx="46.7" cy="10.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(342 46.7 10.7)"/><ellipse cx="51.3" cy="7.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(325 51.3 7.4)"/><ellipse cx="58.9" cy="10.2" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(377 58.9 10.2)"/><ellipse cx="55.2" cy="8.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(351 55.2 8.7)"/><ellipse cx="60.4" cy="6.1" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(334 60.4 6.1)"/><ellipse cx="67.4" cy="10.1" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(386 67.4 10.1)"/><ellipse cx="64.0" cy="8.0" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(360 64.0 8.0)"/><ellipse cx="69.5" cy="6.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(343 69.5 6.3)"/><ellipse cx="75.8" cy="11.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(395 75.8 11.3)"/><ellipse cx="72.8" cy="8.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(369 72.8 8.7)"/><ellipse cx="78.4" cy="7.8" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(352 78.4 7.8)"/><ellipse cx="83.9" cy="13.8" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(404 83.9 13.8)"/><ellipse cx="81.3" cy="10.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(378 81.3 10.7)"/><ellipse cx="87.0" cy="10.8" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(361 87.0 10.8)"/><ellipse cx="91.5" cy="17.5" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(413 91.5 17.5)"/><ellipse cx="89.4" cy="14.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(387 89.4 14.1)"/><ellipse cx="95.1" cy="15.0" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(370 95.1 15.0)"/><ellipse cx="98.4" cy="22.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(422 98.4 22.4)"/><ellipse cx="96.9" cy="18.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(396 96.9 18.7)"/><ellipse cx="102.4" cy="20.5" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(379 102.4 20.5)"/><ellipse cx="104.5" cy="28.3" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(431 104.5 28.3)"/><ellipse cx="103.6" cy="24.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(405 103.6 24.4)"/><ellipse cx="108.7" cy="27.0" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(388 108.7 27.0)"/><ellipse cx="109.6" cy="35.1" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(440 109.6 35.1)"/><ellipse cx="109.3" cy="31.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(414 109.3 31.1)"/><ellipse cx="113.9" cy="34.5" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(397 113.9 34.5)"/><ellipse cx="113.6" cy="42.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(449 113.6 42.6)"/><ellipse cx="113.9" cy="38.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(423 113.9 38.6)"/><ellipse cx="117.9" cy="42.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(406 117.9 42.6)"/><ellipse cx="116.3" cy="50.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(458 116.3 50.6)"/><ellipse cx="117.3" cy="46.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(432 117.3 46.7)"/><ellipse cx="120.6" cy="51.3" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(415 120.6 51.3)"/><ellipse cx="117.8" cy="58.9" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(467 117.8 58.9)"/><ellipse cx="119.3" cy="55.2" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(441 119.3 55.2)"/><circle cx="116.6" cy="83.2" r="2.1" fill="#c62828"/><circle cx="119.6" cy="85.2" r="2.1" fill="#c62828"/><circle cx="115.6" cy="86.4" r="2.1" fill="#c62828"/><circle cx="78.5" cy="118.1" r="2.1" fill="#c62828"/><circle cx="81.5" cy="120.1" r="2.1" fill="#c62828"/><circle cx="77.5" cy="121.3" r="2.1" fill="#c62828"/><circle cx="28.0" cy="106.9" r="2.1" fill="#c62828"/><circle cx="31.0" cy="108.9" r="2.1" fill="#c62828"/><circle cx="27.0" cy="110.1" r="2.1" fill="#c62828"/><circle cx="11.4" cy="44.8" r="2.1" fill="#c62828"/><circle cx="14.4" cy="46.8" r="2.1" fill="#c62828"/><circle cx="10.4" cy="48.0" r="2.1" fill="#c62828"/><circle cx="44.8" cy="11.4" r="2.1" fill="#c62828"/><circle cx="47.8" cy="13.4" r="2.1" fill="#c62828"/><circle cx="43.8" cy="14.6" r="2.1" fill="#c62828"/><circle cx="100.0" cy="21.1" r="2.1" fill="#c62828"/><circle cx="103.0" cy="23.1" r="2.1" fill="#c62828"/><circle cx="99.0" cy="24.3" r="2.1" fill="#c62828"/><circle cx="118.1" cy="49.5" r="2.1" fill="#c62828"/><circle cx="121.1" cy="51.5" r="2.1" fill="#c62828"/><circle cx="117.1" cy="52.7" r="2.1" fill="#c62828"/><g transform="translate(64 117)"><path d="M0 0 L-9 -5 L-9 5 Z M0 0 L9 -5 L9 5 Z" fill="#c62828"/><path d="M-1 1 L-5 9 M1 1 L5 9" stroke="#c62828" stroke-width="2" stroke-linecap="round"/><circle r="2.4" fill="#a61f1f"/></g></svg>
+        </div>
+        <div>
+          <h1
+            class="text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl dark:text-white"
+          >
+            John Simmon Abastas
+          </h1>
+          <p class="mt-2 text-lg font-medium text-zinc-600 dark:text-zinc-300">
+            Backend Developer
+          </p>
+          <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+            Node.js · Express · PostgreSQL
+          </p>
+        </div>
+        </div>
+        <p class="mt-8 text-lg text-zinc-600 dark:text-zinc-400">
+          I build reliable APIs and the systems behind them, from data models
+          and auth to deployment. I recently graduated with a BS in Computer
+          Science from Laguna State Polytechnic University, and I'm looking for
+          my first full-time role as a junior backend or full-stack developer.
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a
@@ -468,7 +491,11 @@
     <footer
       class="mx-auto max-w-2xl px-6 pb-12 text-sm text-zinc-500 dark:text-zinc-400"
     >
-      <p>&copy; 2026 John Simmon Abastas</p>
+      <p>
+        &copy; 2026 John Simmon Abastas<span id="holiday-note" hidden>
+          · Happy holidays ❄</span
+        >
+      </p>
     </footer>
 
     <script>
@@ -490,5 +517,6 @@
         syncLabel();
       });
     </script>
+    <script src="./assets/snow.js" defer></script>
   </body>
 </html>
