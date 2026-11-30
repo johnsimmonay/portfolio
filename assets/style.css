@@ -1,78 +1,49 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
     --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
         'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
 
-    --color-brand-50:  #eef6fc;
-    --color-brand-100: #d5e9f7;
-    --color-brand-200: #a8d2f0;
-    --color-brand-300: #6db5e4;
-    --color-brand-400: #3d9ad8;
-    --color-brand-500: #2a88cf;
-    --color-brand-600: #2377b3;
-    --color-brand-700: #1d6597;
-    --color-brand-800: #17527a;
-    --color-brand-900: #113e5d;
-    --color-brand-950: #0a2539;
+    --color-accent-400: #60a5fa;
+    --color-accent-600: #2563eb;
+    --color-accent-700: #1d4ed8;
 }
 
 @layer base {
     html {
-        font-size: 110%;
+        scroll-padding-top: 5rem;
+        color-scheme: light;
     }
 
-    html {
-        scroll-padding-top: 4rem;
+    html.dark {
+        color-scheme: dark;
     }
 
     :focus-visible {
-        outline: 2px solid var(--color-brand-600);
+        outline: 2px solid var(--color-accent-600);
         outline-offset: 3px;
-        border-radius: 0.375rem;
+        border-radius: 0.25rem;
+    }
+
+    .dark :focus-visible {
+        outline-color: var(--color-accent-400);
     }
 
     ::selection {
-        background-color: #a8d2f0;
-        color: #0a2539;
+        background-color: #bfdbfe;
+        color: #0f172a;
     }
 }
 
 @layer components {
-    @keyframes fade-up {
-        from { opacity: 0; transform: translateY(24px); }
-        to   { opacity: 1; transform: translateY(0); }
+    .link {
+        @apply underline decoration-zinc-300 underline-offset-4 transition-colors hover:decoration-current dark:decoration-zinc-600;
     }
 
-    .animate-fade-up {
-        animation: fade-up 0.7s ease-out both;
-    }
-
-    .animate-delay-1 { animation-delay: 0.15s; }
-    .animate-delay-2 { animation-delay: 0.3s; }
-    .animate-delay-3 { animation-delay: 0.45s; }
-    .animate-delay-4 { animation-delay: 0.6s; }
-
-    .js .reveal {
-        opacity: 0;
-        transform: translateY(32px);
-        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-    }
-
-    .js .reveal.is-visible {
-        opacity: 1;
-        transform: translateY(0);
-    }
-
-    .profile-ring {
-        padding: 5px;
-        border-radius: 9999px;
-        background: linear-gradient(135deg, #2a88cf, #6db5e4, #a8d2f0);
-    }
-
-    .nav-scrolled {
-        box-shadow: 0 1px 12px rgb(0 0 0 / 0.06);
-        border-color: transparent;
+    .section-title {
+        @apply mb-6 text-sm font-medium text-zinc-500 dark:text-zinc-400;
     }
 }
 
@@ -85,12 +56,6 @@
     *::before,
     *::after {
         animation-duration: 0.01ms !important;
-        animation-delay: 0ms !important;
         transition-duration: 0.01ms !important;
-    }
-
-    .js .reveal {
-        opacity: 1;
-        transform: none;
     }
 }
