@@ -6,7 +6,7 @@
     <title>John Simmon Abastas — Backend Developer</title>
     <meta
       name="description"
-      content="John Simmon Abastas is a backend developer and Computer Science graduate who builds APIs with Node.js, Express and PostgreSQL. Open to junior backend and full-stack roles."
+      content="John Simmon Abastas is a backend developer and Computer Science graduate who builds APIs with Python, FastAPI and PostgreSQL. Open to junior backend and full-stack roles."
     />
     <meta name="author" content="John Simmon Abastas" />
     <meta
@@ -26,7 +26,7 @@
     />
     <meta
       property="og:description"
-      content="Backend developer and CS graduate. Node.js, Express, PostgreSQL. Open to junior backend and full-stack roles."
+      content="Backend developer and CS graduate. Python, FastAPI, PostgreSQL, Redis. Open to junior backend and full-stack roles."
     />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
@@ -171,15 +171,16 @@
             Backend Developer
           </p>
           <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-            Node.js · Express · PostgreSQL
+            Python · FastAPI · PostgreSQL · React
           </p>
         </div>
         </div>
         <p class="mt-8 text-lg text-zinc-600 dark:text-zinc-400">
-          I build reliable APIs and the systems behind them, from data models
-          and auth to deployment. I recently graduated with a BS in Computer
-          Science from Laguna State Polytechnic University, and I'm looking for
-          my first full-time role as a junior backend or full-stack developer.
+          I build APIs and the systems behind them: data models, auth,
+          caching, background jobs, tests and deployment. I graduated in 2026
+          with a BS in Computer Science from Laguna State Polytechnic
+          University, and I'm looking for my first full-time role as a junior
+          backend or full-stack developer.
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a
@@ -225,7 +226,7 @@
             Resume (PDF)</a
           >
           <a
-            href="https://github.com/monaypogi"
+            href="https://github.com/johnsimmonay"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center gap-2 rounded-md border border-zinc-200 px-3.5 py-2 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-400 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-zinc-600 dark:hover:text-white"
@@ -276,34 +277,32 @@
               Frontend Developer Intern · SupSoft Tech
             </h3>
             <p class="text-sm text-zinc-500 dark:text-zinc-400">
-              Jan – Apr 2026
+              Jan – Apr 2026 · Remote
             </p>
           </div>
           <p class="mt-2">
             Built the frontend of
             <strong class="font-medium text-zinc-900 dark:text-white"
               >Inturn</strong
-            >, an intern management system for tracking attendance, daily
-            reports and document submissions.
+            >, an intern management system, as part of a remote team.
           </p>
           <ul
             class="mt-3 list-disc space-y-1.5 pl-5 marker:text-zinc-400 dark:marker:text-zinc-600"
           >
             <li>
-              Built an admin dashboard with live counts of interns, attendance
-              and pending reports, plus role-based routing.
+              Turned UI/UX designs into responsive React pages.
             </li>
             <li>
-              Built intern management pages with create, edit and delete,
-              search, filters, pagination and evaluation forms.
+              Built reusable UI components and role-based navigation used
+              across the app.
             </li>
             <li>
-              Built attendance monitoring with date-range and status filters and
-              generated reports.
+              Added client-side form validation to catch invalid input before
+              submission.
             </li>
             <li>
-              Wrote reusable components and form-validation hooks shared across
-              the app.
+              Worked in a team Git workflow to troubleshoot issues and keep the
+              code maintainable.
             </li>
           </ul>
           <ul
@@ -336,38 +335,114 @@
         <article>
           <div class="flex flex-wrap items-baseline justify-between gap-x-4">
             <h3 class="font-semibold text-zinc-900 dark:text-white">
-              LabelCheck
+              JobTrail
             </h3>
             <p class="text-sm text-zinc-500 dark:text-zinc-400">
-              Undergraduate thesis · 2025
+              Personal project · Oct 2026 – present
             </p>
           </div>
           <p class="mt-2">
-            A mobile app that reads food nutrition labels and checks them
-            against DepEd nutrition standards, so school canteens can see which
-            products comply. I built it end to end.
+            A REST API for tracking job applications, with a React web app on
+            top. Built with FastAPI, PostgreSQL and Redis.
           </p>
           <ul
             class="mt-3 list-disc space-y-1.5 pl-5 marker:text-zinc-400 dark:marker:text-zinc-600"
           >
             <li>
-              Built an OCR pipeline with Google Cloud Vision and Sharp
-              preprocessing that reads label fields with 86% accuracy in about
-              344 ms per image.
+              Built the API in FastAPI with Pydantic validation and a router/service layout.
             </li>
             <li>
-              Designed the Node.js and Express API on PostgreSQL (Sequelize),
-              with JWT and bcrypt auth for three user roles.
+              Modeled data in PostgreSQL with SQLAlchemy and versioned schema changes with Alembic.
             </li>
             <li>
-              Added rate limiting and duplicate-report checks to protect the
-              API.
+              Added sign-up and login with argon2 password hashing and JWTs, scoping each user&rsquo;s data to its owner.
             </li>
             <li>
-              Classifies products as green, yellow or red using DepEd nutrient
-              thresholds.
+              Added filtering, search and pagination to the applications endpoint.
             </li>
-            <li>Deployed the backend on Render with SSL-secured PostgreSQL.</li>
+            <li>
+              Cached list results in Redis with versioned keys, so creates, edits and deletes invalidate stale pages instantly.
+            </li>
+            <li>
+              Scheduled follow-up reminders as background jobs with Redis and an RQ worker.
+            </li>
+            <li>
+              Added structured logging and request-logging middleware that records method, path, status and response time.
+            </li>
+            <li>
+              Containerized the API, PostgreSQL, Redis and the worker with Docker Compose.
+            </li>
+            <li>
+              Wrote 60+ pytest tests on a separate test database, run on every push and PR by GitHub Actions.
+            </li>
+            <li>
+              Deployed the API and a React + TypeScript web app (built with AI assistance) on Render and Neon.
+            </li>
+          </ul>
+          <ul
+            class="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400"
+            aria-label="Tech stack"
+          >
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>PostgreSQL</li>
+            <li>SQLAlchemy</li>
+            <li>Redis</li>
+            <li>Docker</li>
+            <li>pytest</li>
+            <li>GitHub Actions</li>
+            <li>React</li>
+            <li>TypeScript</li>
+          </ul>
+          <p class="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+            <a
+              href="https://jobtrail-1-4zhl.onrender.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="link"
+              >JobTrail live demo</a
+            >
+            <a
+              href="https://github.com/johnsimmonay/JobTrail"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="link"
+              >JobTrail source on GitHub</a
+            >
+          </p>
+        </article>
+        <article class="mt-12">
+          <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+            <h3 class="font-semibold text-zinc-900 dark:text-white">
+              LabelCheck
+            </h3>
+            <p class="text-sm text-zinc-500 dark:text-zinc-400">
+              Undergraduate thesis · Dec 2025
+            </p>
+          </div>
+          <p class="mt-2">
+            A mobile scanner that reads food nutrition labels with OCR and
+            flags nutrients against threshold rules for nutritional
+            compliance.
+          </p>
+          <ul
+            class="mt-3 list-disc space-y-1.5 pl-5 marker:text-zinc-400 dark:marker:text-zinc-600"
+          >
+            <li>
+              Integrated the Google Cloud Vision API to turn label images into structured text.
+            </li>
+            <li>
+              Cleaned and organized the extracted nutrition data before checking it against the rules.
+            </li>
+            <li>
+              Built backend services and REST APIs for authentication, user management and nutrition data.
+            </li>
+            <li>
+              Implemented secure authentication with JWT, bcrypt and role-based authorization.
+            </li>
+            <li>
+              Deployed the backend services to a cloud-hosted environment.
+            </li>
           </ul>
           <ul
             class="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400"
@@ -379,7 +454,6 @@
             <li>Express</li>
             <li>PostgreSQL</li>
             <li>Google Cloud Vision</li>
-            <li>Render</li>
           </ul>
           <p class="mt-4 text-sm">
             <a
@@ -403,24 +477,19 @@
         <dl class="grid gap-x-6 gap-y-3 sm:grid-cols-[10rem_1fr]">
           <dt class="font-medium text-zinc-900 dark:text-white">Languages</dt>
           <dd class="-mt-2 sm:mt-0">
-            JavaScript, TypeScript, Python, SQL, HTML, CSS
+            Python, TypeScript, JavaScript (ES6+), SQL, HTML, CSS
           </dd>
-          <dt class="font-medium text-zinc-900 dark:text-white">Backend</dt>
+          <dt class="font-medium text-zinc-900 dark:text-white">Frameworks</dt>
           <dd class="-mt-2 sm:mt-0">
-            Node.js, Express, REST APIs, JWT auth, PostgreSQL, MongoDB,
-            Sequelize, Mongoose
+            FastAPI, Node.js, Express, React, React Native, Tailwind CSS
           </dd>
-          <dt class="font-medium text-zinc-900 dark:text-white">
-            Frontend &amp; mobile
-          </dt>
-          <dd class="-mt-2 sm:mt-0">React, React Native, Tailwind CSS</dd>
-          <dt class="font-medium text-zinc-900 dark:text-white">
-            Data &amp; ML
-          </dt>
-          <dd class="-mt-2 sm:mt-0">pandas, scikit-learn</dd>
+          <dt class="font-medium text-zinc-900 dark:text-white">Databases</dt>
+          <dd class="-mt-2 sm:mt-0">
+            PostgreSQL, Redis
+          </dd>
           <dt class="font-medium text-zinc-900 dark:text-white">Tools</dt>
           <dd class="-mt-2 sm:mt-0">
-            Git, GitHub, Postman, VS Code, Render, Google Cloud Vision
+            Git, GitHub, GitHub Actions, Docker, pytest, VS Code, Claude Code, Cursor, ChatGPT
           </dd>
         </dl>
       </section>
@@ -437,10 +506,14 @@
             BS Computer Science
           </h3>
           <p class="text-sm text-zinc-500 dark:text-zinc-400">
-            Laguna State Polytechnic University
+            2022 – 2026
           </p>
         </div>
-        <p class="mt-1">Specialization in Intelligent Systems</p>
+        <p class="mt-1">Laguna State Polytechnic University</p>
+        <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+          Relevant coursework: Software Engineering, Artificial Intelligence,
+          Operating Systems
+        </p>
 
         <h3 class="mt-10 font-semibold text-zinc-900 dark:text-white">
           Certifications
