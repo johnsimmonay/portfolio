@@ -40,9 +40,7 @@
       <nav aria-label="Main">
         <ul>
           <li>
-            <a href="#profile" aria-current="true"
-              ><img src="./assets/images/avatar.webp" alt="" width="26" height="26" class="hidden h-6.5 w-6.5 sm:block" />Profile</a
-            >
+            <a href="#profile" aria-current="true">Profile</a>
           </li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
@@ -56,7 +54,7 @@
       <!-- Profile -->
       <section id="profile" aria-labelledby="name" class="layer layer-profile">
         <div>
-          <div class="grid grid-cols-[6rem_1fr] items-center gap-x-4 gap-y-3 sm:grid-cols-[10rem_4.5rem_1fr] sm:gap-x-5 sm:gap-y-0">
+          <div class="grid grid-cols-[6rem_1fr] items-center gap-x-4 gap-y-3 sm:grid-cols-[10rem_1fr] sm:gap-x-5 sm:gap-y-0">
             <img
               src="./assets/images/avatar.webp"
               alt="Portrait of John Simmon Abastas"
@@ -65,16 +63,8 @@
               fetchpriority="high"
               class="sm:row-span-2 h-24 w-24 object-cover shadow-xl shadow-black/60 sm:h-40 sm:w-40"
             />
-            <svg aria-hidden="true" focusable="false" viewBox="0 0 64 72" class="hidden h-20 w-18 self-center sm:row-span-2 sm:block">
-                  <defs><linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4d9dd"/><stop offset=".5" stop-color="#7f878e"/><stop offset="1" stop-color="#b9c0c5"/></linearGradient></defs>
-                  <path d="M6 2h16l10 12L42 2h16L44 26H20z" fill="#39424d"/>
-                  <path d="M32 10l29 29-29 29L3 39z" fill="url(#steel)"/>
-                  <path d="M32 17l22 22-22 22-22-22z" fill="#1c2530"/>
-                  <path d="M32 29l15 7-15 7-15-7z" fill="#eef1f3"/>
-                  <path d="M23 41v6c3 3.5 15 3.5 18 0v-6l-9 4z" fill="#c3cad0"/>
-                </svg>
-            <h1 id="name" class="text-3xl leading-tight text-bright sm:self-end sm:text-5xl">John Simmon Abastas</h1>
-            <div class="status-row col-span-2 sm:col-span-1 sm:col-start-3 sm:mt-1 sm:self-start sm:border-b sm:border-white/25 sm:pb-3">
+            <h1 id="name" class="page-title sm:self-end">John Simmon Abastas</h1>
+            <div class="status-row col-span-2 sm:col-span-1 sm:col-start-2 sm:mt-1 sm:self-start sm:border-b sm:border-white/25 sm:pb-3">
                     <span class="text-win">Open to work</span>
                     <a href="https://github.com/johnsimmonay" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="h-4.5 w-4.5" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>GitHub: johnsimmonay</a>
                     <a href="mailto:abastasjohnsimmon@gmail.com"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="h-6 w-6"><path d="M0 0h24v24H0z" fill="#2f7d3a"/><path d="M5 7.500h14v9.500H5zM5 8l7 5 7-5" fill="none" stroke="#fff" stroke-width="1.8"/></svg>Email me</a>
@@ -85,19 +75,19 @@
           <div class="mt-6 grid gap-1 sm:mt-10 lg:grid-cols-[1.05fr_1fr]">
             <!-- User feed -->
             <div class="panel p-5 sm:p-7">
-              <h2 class="panel-label text-sm">User feed</h2>
-              <p class="mt-5 text-3xl leading-tight text-bright">Backend Developer</p>
-              <p class="mt-4 max-w-[58ch] text-lg">
+              <h2 class="panel-label">User feed</h2>
+              <p class="mt-4 item-title">Backend Developer</p>
+              <p class="mt-4 max-w-[58ch]">
                 I build APIs and the systems behind them: data models, auth,
                 caching, background jobs, tests and deployment.
               </p>
-              <p class="mt-4 max-w-[58ch] text-lg">
+              <p class="mt-4 max-w-[58ch]">
                 I'm looking for my first full-time role as a junior backend or
                 full-stack developer.
               </p>
               <div id="education" class="mt-8 border-t border-white/15 pt-6">
-                <h3 class="text-dim">Education</h3>
-                <p class="mt-1 text-xl text-bright">BS Computer Science</p>
+                <h3 class="panel-label">Education</h3>
+                <p class="mt-4 item-title">BS Computer Science</p>
                 <p>Laguna State Polytechnic University, 2022 – 2026</p>
                 <p class="mt-3 text-dim">
                   Coursework: Software Engineering, Artificial Intelligence,
@@ -107,22 +97,22 @@
             </div>
 
             <div class="grid grid-cols-2 gap-1">
-              <!-- Playstyle: self-rated shape, drawn from 5, 4, 3, 4, 3 out of 5 -->
-              <div class="panel col-span-2 p-3 sm:p-4">
+              <!-- Playstyle: self-rated shape, drawn from 5, 3, 3, 3, 2 out of 5 -->
+              <div class="panel col-span-2 p-5 sm:p-7">
                 <h2 class="panel-label">Playstyle</h2>
-                <svg viewBox="0 0 400 262" class="playstyle mx-auto block w-full max-w-md" aria-hidden="true" focusable="false">
+                <svg viewBox="0 0 400 262" class="playstyle mx-auto block w-full max-w-[25rem]" aria-hidden="true" focusable="false">
               <defs><radialGradient id="pent" gradientUnits="userSpaceOnUse" cx="200" cy="138" r="104"><stop offset="0" stop-color="#2d3138"/><stop offset=".5" stop-color="#4d5157"/><stop offset="1" stop-color="#7d8084"/></radialGradient></defs>
               <polygon points="200.0,36.0 297.0,106.5 260.0,220.5 140.0,220.5 103.0,106.5" fill="url(#pent)"/>
               <path d="M200 138L200.0 36.0M200 138L297.0 106.5M200 138L260.0 220.5M200 138L140.0 220.5M200 138L103.0 106.5" stroke="#5d6167"/>
               <polygon points="200.0,87.0 248.5,122.2 230.0,179.3 170.0,179.3 151.5,122.2" fill="none" stroke="#666a70"/>
-              <g class="shape"><polygon points="200.0,36.0 277.6,112.8 236.0,187.5 152.0,204.0 141.8,119.1" fill="#ff9a4d" fill-opacity=".38" stroke="#ffb27a" stroke-width="2" stroke-linejoin="round"/><circle cx="200.0" cy="36.0" r="4.5" fill="#ffc89a"/><circle cx="277.6" cy="112.8" r="4.5" fill="#ffc89a"/><circle cx="236.0" cy="187.5" r="4.5" fill="#ffc89a"/><circle cx="152.0" cy="204.0" r="4.5" fill="#ffc89a"/><circle cx="141.8" cy="119.1" r="4.5" fill="#ffc89a"/></g>
-              <g fill="#b4bdc5" font-size="15.5" font-weight="500" letter-spacing=".6">
-                <text x="200" y="26" text-anchor="middle">BACKEND</text><text x="302" y="102">DATABASES</text><text x="266" y="242">FRONTEND</text><text x="132" y="234" text-anchor="end">TESTING</text><text x="132" y="253" text-anchor="end">&amp; DEVOPS</text><text x="98" y="102" text-anchor="end">SECURITY</text>
+              <g class="shape"><polygon points="200.0,36.0 258.2,119.1 236.0,187.5 164.0,187.5 161.2,125.4" fill="#ff9a4d" fill-opacity=".38" stroke="#ffb27a" stroke-width="2" stroke-linejoin="round"/><circle cx="200.0" cy="36.0" r="4.5" fill="#ffc89a"/><circle cx="258.2" cy="119.1" r="4.5" fill="#ffc89a"/><circle cx="236.0" cy="187.5" r="4.5" fill="#ffc89a"/><circle cx="164.0" cy="187.5" r="4.5" fill="#ffc89a"/><circle cx="161.2" cy="125.4" r="4.5" fill="#ffc89a"/></g>
+              <g fill="#b4bdc5" font-size="15" font-weight="500" letter-spacing=".6">
+                <text x="200" y="26" text-anchor="middle">BACKEND</text><text x="302" y="102">DATABASES</text><text x="266" y="242">FRONTEND</text><text x="134" y="242" text-anchor="end">TESTING</text><text x="98" y="102" text-anchor="end">SECURITY</text>
               </g>
             </svg>
                 <p class="sr-only">
-                  Focus, strongest first: Backend; then Databases and Testing
-                  &amp; DevOps; then Frontend and Security.
+                  Focus, strongest first: Backend; then Databases, Frontend and
+                  Testing; then Security.
                 </p>
                 <p class="mt-2 flex flex-wrap items-center justify-between gap-x-4 text-dim">
                   <span>Self-rated focus, not a test score</span>
@@ -131,10 +121,10 @@
                   >
                 </p>
               </div>
-              <p class="panel stat"><span>Tests written</span> <b>60+</b></p>
-              <p class="panel stat"><span>Projects deployed</span> <b>2</b></p>
-              <p class="panel stat"><span>Admin pages built</span> <b>9</b></p>
-              <p class="panel stat"><span>Forms validated</span> <b>7</b></p>
+              <p class="panel stat"><span>Language</span> <b>Python</b></p>
+              <p class="panel stat"><span>Framework</span> <b>FastAPI</b></p>
+              <p class="panel stat"><span>Database</span> <b>PostgreSQL</b></p>
+              <p class="panel stat"><span>Frontend</span> <b>React</b></p>
             </div>
           </div>
         </div>
@@ -144,25 +134,26 @@
       <section id="experience" aria-labelledby="experience-title" class="layer">
         <div>
           <h2 id="experience-title" class="section-title">Experience</h2>
-          <article class="mt-6 border-t border-white/20 pt-6">
-            <div class="flex flex-wrap items-baseline justify-between gap-x-6">
-              <h3 class="text-2xl text-bright">Frontend Developer Intern</h3>
+          <article class="mt-6 grid gap-x-10 gap-y-4 border-t border-white/20 pt-6 md:grid-cols-[16rem_1fr]">
+            <div>
+              <h3 class="item-title">Frontend Developer Intern</h3>
+              <p>SupSoft Tech, remote</p>
               <p class="text-dim">Jan – Apr 2026</p>
+              <p class="mt-3 text-dim">React, JavaScript, Tailwind CSS</p>
             </div>
-            <p class="text-dim">SupSoft Tech, remote</p>
-            <p class="mt-4 text-lg">
-              Built the frontend of Inturn, an intern management web app, in a
-              team of four.
-            </p>
-            <ul class="mt-4 grid list-disc gap-x-12 gap-y-2 pl-5 marker:text-dim md:grid-cols-2">
-              <li>Built 9 responsive admin pages in React and Tailwind CSS.</li>
-              <li>Wrote a reusable form validation hook and rules, used on 7 admin forms to catch bad input.</li>
-              <li>Built the shared components for all admin pages: data table, pagination, modals, confirm dialogs and toasts.</li>
-              <li>Added light and dark themes with a React context that saves the user's preference.</li>
-              <li>Set up role-based routing that sends admins and interns to separate dashboards.</li>
-              <li>Worked with feature branches and pull requests.</li>
-            </ul>
-            <p class="mt-5 text-dim">React, JavaScript, Tailwind CSS</p>
+            <div>
+              <p class="max-w-[75ch] text-bright">
+                Built the frontend of Inturn, an intern management web app, in
+                a team of four using feature branches and pull requests.
+              </p>
+              <ul class="points mt-4">
+                <li>Built 9 responsive admin pages in React and Tailwind CSS.</li>
+                <li>Built the shared components those pages use: data table, pagination, modals, confirm dialogs and toasts.</li>
+                <li>Wrote a reusable form validation hook that catches bad input on 7 admin forms.</li>
+                <li>Set up role-based routing, so admins and interns each land on their own dashboard.</li>
+                <li>Added light and dark themes that remember each user's choice.</li>
+              </ul>
+            </div>
           </article>
         </div>
       </section>
@@ -174,61 +165,27 @@
             <h2 id="projects-title" class="section-title">Projects</h2>
           </div>
           <div class="bg-[#02080dcc]">
-            <div class="cols hidden! px-12 py-2 uppercase md:grid!" aria-hidden="true">
+            <div class="cols panel-label hidden! px-12 py-2 md:grid!" aria-hidden="true">
               <span class="col-span-2">Project</span><span>Status</span><span>Date</span><span>Type</span>
             </div>
             <details class="match" open>
               <summary class="cols">
-                <svg aria-hidden="true" focusable="false" viewBox="0 0 64 36" class="h-9 w-16"><path d="M0 0h64v36H0z" fill="#145d66"/><path d="M0 0h30l34 28v8H0z" fill="#0f3f49"/><path d="M14 27L32 18 50 9M32 18L14 9" stroke="#c6ced6" stroke-width="1.5" stroke-dasharray="1.5 3" stroke-linecap="round"/><path d="M14 22l5 5-5 5-5-5z" fill="#84bd55"/><path d="M32 11l7 7-7 7-7-7z" fill="#ff9a4d"/><path d="M50 4l5 5-5 5-5-5zM14 4l5 5-5 5-5-5z" fill="#dfe6ea"/></svg>
-                <h3 class="text-lg font-medium text-bright">JobTrail</h3>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 64 36" class="h-9 w-16"><path d="M0 0h64v36H0z" fill="#145d66"/><path d="M0 0h64L20 36H0z" fill="#1b737d"/><path d="M15 5h34v26H15z" fill="#eef1f3"/><path d="M26 11h18M26 18h14M26 25h16" stroke="#12343c" stroke-width="2"/><path d="M19 11h3M19 18h3" stroke="#3f8f3a" stroke-width="3"/><path d="M19 25h3" stroke="#ff9a4d" stroke-width="3"/></svg>
+                <h3 class="item-title">JobTrail</h3>
                 <span class="cell font-medium text-win">Live</span>
                 <span class="cell">Oct 2026 – present</span>
                 <span class="cell">Personal project</span>
                 <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" class="chevron" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg>
               </summary>
               <div class="px-4 pt-2 pb-8 sm:px-12">
-                <div class="grid items-start gap-8 lg:grid-cols-[1fr_16rem]">
-                  <div>
-                    <p class="mb-4 max-w-[60ch] text-lg text-bright">
-                      A REST API for tracking job applications, with a React
-                      web app on top.
-                    </p>
-                    <ul class="points">
-                <li>Built the API in FastAPI with Pydantic validation and a router/service layout.</li>
-                <li>Modeled data in PostgreSQL with SQLAlchemy and versioned schema changes with Alembic.</li>
-                <li>Added sign-up and login with argon2 password hashing and JWTs, scoping each user's data to its owner.</li>
-                <li>Added filtering, search and pagination to the applications endpoint.</li>
-                <li>Cached list results in Redis with versioned keys, so creates, edits and deletes invalidate stale pages instantly.</li>
-                <li>Scheduled follow-up reminders as background jobs with Redis and an RQ worker.</li>
-                <li>Added structured logging and middleware that records method, path, status and response time.</li>
-                <li>Containerized the API, PostgreSQL, Redis and the worker with Docker Compose.</li>
-                <li>Wrote 60+ pytest tests on a separate test database, run on every push and PR by GitHub Actions.</li>
-                <li>Deployed the API and a React + TypeScript web app (built with AI assistance) on Render and Neon.</li>
-              </ul>
-                  </div>
-                  <svg viewBox="0 0 272 272" role="img" aria-label="JobTrail architecture: the React web app calls the FastAPI service, which uses PostgreSQL for data and Redis for caching. An RQ worker takes background jobs from Redis." class="mx-auto block w-full max-w-64">
-              <defs>
-                <linearGradient id="land" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#143f45"/><stop offset=".47" stop-color="#12343c"/><stop offset=".53" stop-color="#13293a"/><stop offset="1" stop-color="#182c4c"/></linearGradient>
-                <clipPath id="map"><path d="M10 1h252l9 9v252l-9 9H10l-9-9V10z"/></clipPath>
-              </defs>
-              <path d="M10 1h252l9 9v252l-9 9H10l-9-9V10z" fill="url(#land)" stroke="#0b1014" stroke-width="2"/>
-              <path clip-path="url(#map)" d="M1 34c46 14 66 40 92 70s60 34 88 62 50 66 90 78" fill="none" stroke="#2f7d88" stroke-opacity=".55" stroke-width="20"/>
-              <g fill="#0b1014" fill-opacity=".22"><circle cx="30" cy="112" r="13"/><circle cx="48" cy="126" r="10"/><circle cx="34" cy="138" r="9"/><circle cx="196" cy="112" r="12"/><circle cx="214" cy="124" r="10"/><circle cx="118" cy="232" r="11"/><circle cx="136" cy="244" r="9"/><circle cx="128" cy="32" r="11"/><circle cx="146" cy="24" r="8"/></g>
-              <g fill="none" stroke="#c6ced6" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round">
-                <path d="M56 208L122 148"/><path d="M150 124L212 64"/><path d="M122 124L72 72"/><path d="M60 48C110 20 250 110 214 192"/>
-              </g>
-              <g stroke="#0b1014" stroke-width="2">
-                <path d="M46 198l18 18-18 18-18-18z" fill="#84bd55"/>
-                <path d="M136 114l22 22-22 22-22-22z" fill="#ff9a4d"/>
-                <path d="M224 34l18 18-18 18-18-18z" fill="#8fa9bd"/>
-                <path d="M60 42l18 18-18 18-18-18z" fill="#8fa9bd"/>
-                <path d="M212 188l18 18-18 18-18-18z" fill="#8fa9bd"/>
-              </g>
-              <g fill="#fff" font-size="17" font-weight="700" text-anchor="middle" stroke="#0b1014" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
-                <text x="54" y="254">React app</text><text x="136" y="178">FastAPI</text><text x="218" y="90">PostgreSQL</text><text x="60" y="97">Redis</text><text x="212" y="244">RQ worker</text>
-              </g>
-            </svg>
-                </div>
+                <ul class="points">
+                  <li>Built a FastAPI REST API for tracking job applications with Pydantic validation and a router/service layout, modeling data in PostgreSQL with SQLAlchemy and versioning schema changes in Alembic.</li>
+                  <li>Built registration and login with argon2 password hashing and JWT tokens, scoping each user's data to its owner.</li>
+                  <li>Added filtering, search and pagination to the job applications endpoint, and cached list results in Redis with versioned keys, so creates, edits and deletes invalidate stale pages instantly.</li>
+                  <li>Scheduled follow-up reminders as background jobs with Redis and an RQ worker, and added structured logging with a request-logging middleware that records method, path, status and response time.</li>
+                  <li>Containerized the API, PostgreSQL, Redis and the worker with Docker Compose, and wrote 60+ pytest tests on a separate test database, run on every push and PR by GitHub Actions CI.</li>
+                  <li>Deployed the API and a React + TypeScript web app (built with AI assistance) on Render and Neon.</li>
+                </ul>
                 <p class="mt-5 text-dim">
                   Python, FastAPI, PostgreSQL, SQLAlchemy, Redis, Docker,
                   pytest, GitHub Actions, React, TypeScript
@@ -242,25 +199,21 @@
             <details class="match">
               <summary class="cols">
                 <svg aria-hidden="true" focusable="false" viewBox="0 0 64 36" class="h-9 w-16"><path d="M0 0h64v36H0z" fill="#5d3a2a"/><path d="M0 0h64L20 36H0z" fill="#7a4a30"/><path d="M23 5h18v26H23z" fill="#eef1f3"/><path d="M26 10h12M26 14h8M26 23h12M26 27h6" stroke="#3a2a22" stroke-width="1.5"/><path d="M14 18.500h36" stroke="#ff9a4d" stroke-width="2"/></svg>
-                <h3 class="text-lg font-medium text-bright">LabelCheck</h3>
+                <h3 class="item-title">LabelCheck</h3>
                 <span class="cell font-medium text-win">Completed</span>
                 <span class="cell">Dec 2025</span>
                 <span class="cell">Undergraduate thesis</span>
                 <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" class="chevron" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg>
               </summary>
               <div class="px-4 pt-2 pb-8 sm:px-12">
-                <p class="mb-4 max-w-[60ch] text-lg text-bright">
-                  A mobile scanner that reads food nutrition labels with OCR
-                  and flags nutrients against threshold rules for nutritional
-                  compliance.
-                </p>
                 <ul class="points">
-                <li>Integrated the Google Cloud Vision API to turn label images into structured text.</li>
-                <li>Cleaned and organized the extracted nutrition data before checking it against the rules.</li>
-                <li>Built backend services and REST APIs for authentication, user management and nutrition data.</li>
-                <li>Implemented secure authentication with JWT, bcrypt and role-based authorization.</li>
-                <li>Deployed the backend services to a cloud-hosted environment.</li>
-              </ul>
+                  <li>Developed a mobile app that reads food labels with OCR and flags nutrients against threshold rules.</li>
+                  <li>Integrated Google Cloud Vision API to turn label images into structured text for processing.</li>
+                  <li>Built backend services and REST APIs for authentication, user management and nutrition data.</li>
+                  <li>Applied data preprocessing to clean and organize extracted nutritional information.</li>
+                  <li>Implemented secure authentication using JWT, bcrypt and role-based authorization.</li>
+                  <li>Deployed backend services to a cloud-hosted environment.</li>
+                </ul>
                 <p class="mt-5 text-dim">
                   React Native, TypeScript, Node.js, Express, PostgreSQL,
                   Google Cloud Vision
@@ -272,7 +225,7 @@
             </details>
           </div>
           <div class="flex flex-wrap items-center gap-x-8 gap-y-4 bg-[#15161f] bg-linear-to-r from-[#5a4316] to-[#15161f] to-45% px-4 py-5 sm:px-12">
-            <p class="panel-label text-lg text-bright">See more code</p>
+            <p class="panel-label text-bright">See more code</p>
             <p class="flex-1 basis-60 font-medium text-brass">
               My other public repositories are on GitHub.
             </p>
@@ -288,19 +241,19 @@
           <dl class="mt-6 divide-y divide-white/10 border-t border-white/20">
           <div class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr]">
             <dt class="text-dim">Languages</dt>
-            <dd class="text-lg text-bright">Python, TypeScript, JavaScript (ES6+), SQL, HTML, CSS</dd>
+            <dd class="text-bright">Python, TypeScript, JavaScript (ES6+), SQL, HTML, CSS</dd>
           </div>
           <div class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr]">
             <dt class="text-dim">Frameworks</dt>
-            <dd class="text-lg text-bright">FastAPI, Node.js, Express, React, React Native, Tailwind CSS</dd>
+            <dd class="text-bright">FastAPI, Node.js, Express, React, React Native, Tailwind CSS</dd>
           </div>
           <div class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr]">
             <dt class="text-dim">Databases</dt>
-            <dd class="text-lg text-bright">PostgreSQL, Redis</dd>
+            <dd class="text-bright">PostgreSQL, Redis</dd>
           </div>
           <div class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr]">
             <dt class="text-dim">Tools</dt>
-            <dd class="text-lg text-bright">Git, GitHub, GitHub Actions, Docker, pytest, VS Code, Claude Code, Cursor, ChatGPT</dd>
+            <dd class="text-bright">Git, GitHub, GitHub Actions, Docker, pytest, VS Code, Claude Code, Cursor, ChatGPT</dd>
           </div>
           </dl>
         </div>
@@ -311,7 +264,7 @@
         <div>
           <h2 id="certs-title" class="section-title">Certifications</h2>
           <p class="mt-1 text-dim">LinkedIn Learning, 2026</p>
-          <ul class="mt-6 grid gap-x-12 border-t border-white/20 pt-4 text-lg text-bright md:grid-cols-2">
+          <ul class="mt-6 grid gap-x-12 border-t border-white/20 pt-4 text-bright md:grid-cols-2">
             <li class="py-2">JavaScript Essential Training</li>
             <li class="py-2">Level Up JavaScript</li>
             <li class="py-2">Introduction to Web APIs</li>
@@ -330,9 +283,9 @@
       <div class="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-x-10 gap-y-6">
         <div>
           <p class="text-dim">Email is the fastest way to reach me.</p>
-          <a href="mailto:abastasjohnsimmon@gmail.com" class="link text-xl break-all">abastasjohnsimmon@gmail.com</a>
+          <a href="mailto:abastasjohnsimmon@gmail.com" class="link break-all">abastasjohnsimmon@gmail.com</a>
         </div>
-        <div class="text-sm text-dim">
+        <div class="text-dim">
           <p>&copy; 2026 John Simmon Abastas.<span id="holiday-note" hidden> Happy holidays ❄</span></p>
           <p>Inspired by the Dota 2 profile page. Not affiliated with Valve.</p>
         </div>
