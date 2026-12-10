@@ -3,593 +3,345 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>John Simmon Abastas — Backend Developer</title>
+    <title>John Simmon Abastas — Junior Backend Developer</title>
     <meta
       name="description"
-      content="John Simmon Abastas is a backend developer and Computer Science graduate who builds APIs with Python, FastAPI and PostgreSQL. Open to junior backend and full-stack roles."
+      content="John Simmon Abastas is a junior backend developer and Computer Science graduate who builds APIs with Python, FastAPI and PostgreSQL. Open to junior backend and full-stack roles."
     />
     <meta name="author" content="John Simmon Abastas" />
-    <meta
-      name="theme-color"
-      content="#ffffff"
-      media="(prefers-color-scheme: light)"
-    />
-    <meta
-      name="theme-color"
-      content="#09090b"
-      media="(prefers-color-scheme: dark)"
-    />
+    <meta name="theme-color" content="#050a16" />
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="John Simmon Abastas — Backend Developer"
+      content="John Simmon Abastas — Junior Backend Developer"
     />
     <meta
       property="og:description"
-      content="Backend developer and CS graduate. Python, FastAPI, PostgreSQL, Redis. Open to junior backend and full-stack roles."
+      content="Junior backend developer and CS graduate. Python, FastAPI, PostgreSQL, Redis. Open to junior backend and full-stack roles."
     />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
-    <script>
-      (function () {
-        var stored = null;
-        try {
-          stored = localStorage.getItem("theme");
-        } catch (e) {}
-        var dark = stored
-          ? stored === "dark"
-          : matchMedia("(prefers-color-scheme: dark)").matches;
-        document.documentElement.classList.toggle("dark", dark);
-      })();
-    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="./assets/output.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./assets/output.css" />
   </head>
-  <body
-    class="bg-white font-sans text-[15px] leading-relaxed text-zinc-700 antialiased sm:text-base dark:bg-zinc-950 dark:text-zinc-300"
-  >
+  <body>
     <a
       href="#main"
-      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-zinc-900 focus:shadow-lg dark:focus:bg-zinc-900 dark:focus:text-white"
+      class="btn sr-only focus:not-sr-only focus:fixed focus:top-1 focus:left-2 focus:z-50 focus:px-4 focus:py-1.5"
       >Skip to content</a
     >
 
-    <header
-      class="sticky top-0 z-40 border-b border-transparent bg-white/85 backdrop-blur dark:bg-zinc-950/85"
-    >
-      <div
-        class="mx-auto flex h-16 max-w-2xl items-center justify-between px-6"
-      >
-        <a href="#top" class="font-semibold text-zinc-900 dark:text-white"
-          >John Simmon Abastas</a
-        >
-        <nav
-          aria-label="Main"
-          class="flex items-center gap-1 text-sm text-zinc-500 dark:text-zinc-400"
-        >
-          <ul class="mr-3 hidden items-center gap-5 sm:flex">
-            <li>
-              <a
-                href="#experience"
-                class="transition-colors hover:text-zinc-900 dark:hover:text-white"
-                >Experience</a
-              >
-            </li>
-            <li>
-              <a
-                href="#projects"
-                class="transition-colors hover:text-zinc-900 dark:hover:text-white"
-                >Projects</a
-              >
-            </li>
-            <li>
-              <a
-                href="#contact"
-                class="transition-colors hover:text-zinc-900 dark:hover:text-white"
-                >Contact</a
-              >
-            </li>
-          </ul>
-          <button
-            id="snow-toggle"
-            type="button"
-            hidden
-            class="rounded-md p-2 transition-colors hover:text-zinc-900 aria-pressed:text-zinc-900 dark:hover:text-white dark:aria-pressed:text-white"
-            aria-label="Turn off snow"
-            aria-pressed="true"
-          >
-            <svg aria-hidden="true" focusable="false" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M3.34 17L20.66 7M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.6 10.3l3.4-.9-.9-3.4M17.9 18l-.9-3.4 3.4-.9M3.6 13.7l3.4.9-.9 3.4M17.9 6l-.9 3.4 3.4.9"/></svg>
-          </button>
-          <button
-            id="theme-toggle"
-            type="button"
-            class="-mr-2 rounded-md p-2 transition-colors hover:text-zinc-900 dark:hover:text-white"
-            aria-label="Switch to dark theme"
-          >
-            <svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-5 w-5 dark:hidden"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
-              />
-            </svg>
-            <svg
-              aria-hidden="true"
-              focusable="false"
-              class="hidden h-5 w-5 dark:block"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
-              />
-            </svg>
-          </button>
-        </nav>
-      </div>
+    <header class="topnav">
+      <nav aria-label="Main">
+        <ul>
+          <li>
+            <a href="#profile" aria-current="true">Profile</a>
+          </li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certs">Certs</a></li>
+        </ul>
+      </nav>
     </header>
 
-    <main id="main" class="mx-auto max-w-2xl px-6">
-      <!-- Intro -->
-      <section id="top" class="pt-16 pb-20 sm:pt-24">
-        <div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-8">
-        <div class="relative mx-auto h-52 w-52 shrink-0 sm:mx-0 sm:-ml-4">
-        <img
-          src="./assets/images/avatar.webp"
-          alt="Portrait of John Simmon Abastas"
-          width="400"
-          height="400"
-          fetchpriority="high"
-          class="absolute inset-4 h-44 w-44 rounded-full bg-zinc-100 object-cover dark:bg-zinc-800"
-        />
-          <svg id="wreath" hidden aria-hidden="true" focusable="false" viewBox="0 0 128 128" class="pointer-events-none absolute inset-0 h-full w-full"><ellipse cx="121.9" cy="60.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(64 121.9 60.4)"/><ellipse cx="117.9" cy="67.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(116 117.9 67.4)"/><ellipse cx="120.0" cy="64.0" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(90 120.0 64.0)"/><ellipse cx="121.7" cy="69.5" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(73 121.7 69.5)"/><ellipse cx="116.7" cy="75.8" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(125 116.7 75.8)"/><ellipse cx="119.3" cy="72.8" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(99 119.3 72.8)"/><ellipse cx="120.2" cy="78.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(82 120.2 78.4)"/><ellipse cx="114.2" cy="83.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(134 114.2 83.9)"/><ellipse cx="117.3" cy="81.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(108 117.3 81.3)"/><ellipse cx="117.2" cy="87.0" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(91 117.2 87.0)"/><ellipse cx="110.5" cy="91.5" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(143 110.5 91.5)"/><ellipse cx="113.9" cy="89.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(117 113.9 89.4)"/><ellipse cx="113.0" cy="95.1" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(100 113.0 95.1)"/><ellipse cx="105.6" cy="98.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(152 105.6 98.4)"/><ellipse cx="109.3" cy="96.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(126 109.3 96.9)"/><ellipse cx="107.5" cy="102.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(109 107.5 102.4)"/><ellipse cx="99.7" cy="104.5" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(161 99.7 104.5)"/><ellipse cx="103.6" cy="103.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(135 103.6 103.6)"/><ellipse cx="101.0" cy="108.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(118 101.0 108.7)"/><ellipse cx="92.9" cy="109.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(170 92.9 109.6)"/><ellipse cx="96.9" cy="109.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(144 96.9 109.3)"/><ellipse cx="93.5" cy="113.9" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(127 93.5 113.9)"/><ellipse cx="85.4" cy="113.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(179 85.4 113.6)"/><ellipse cx="89.4" cy="113.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(153 89.4 113.9)"/><ellipse cx="85.4" cy="117.9" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(136 85.4 117.9)"/><ellipse cx="77.4" cy="116.3" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(188 77.4 116.3)"/><ellipse cx="81.3" cy="117.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(162 81.3 117.3)"/><ellipse cx="76.7" cy="120.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(145 76.7 120.6)"/><ellipse cx="69.1" cy="117.8" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(197 69.1 117.8)"/><ellipse cx="72.8" cy="119.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(171 72.8 119.3)"/><ellipse cx="67.6" cy="121.9" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(154 67.6 121.9)"/><ellipse cx="60.6" cy="117.9" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(206 60.6 117.9)"/><ellipse cx="64.0" cy="120.0" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(180 64.0 120.0)"/><ellipse cx="58.5" cy="121.7" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(163 58.5 121.7)"/><ellipse cx="52.2" cy="116.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(215 52.2 116.7)"/><ellipse cx="55.2" cy="119.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(189 55.2 119.3)"/><ellipse cx="49.6" cy="120.2" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(172 49.6 120.2)"/><ellipse cx="44.1" cy="114.2" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(224 44.1 114.2)"/><ellipse cx="46.7" cy="117.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(198 46.7 117.3)"/><ellipse cx="41.0" cy="117.2" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(181 41.0 117.2)"/><ellipse cx="36.5" cy="110.5" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(233 36.5 110.5)"/><ellipse cx="38.6" cy="113.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(207 38.6 113.9)"/><ellipse cx="32.9" cy="113.0" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(190 32.9 113.0)"/><ellipse cx="29.6" cy="105.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(242 29.6 105.6)"/><ellipse cx="31.1" cy="109.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(216 31.1 109.3)"/><ellipse cx="25.6" cy="107.5" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(199 25.6 107.5)"/><ellipse cx="23.5" cy="99.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(251 23.5 99.7)"/><ellipse cx="24.4" cy="103.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(225 24.4 103.6)"/><ellipse cx="19.3" cy="101.0" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(208 19.3 101.0)"/><ellipse cx="18.4" cy="92.9" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(260 18.4 92.9)"/><ellipse cx="18.7" cy="96.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(234 18.7 96.9)"/><ellipse cx="14.1" cy="93.5" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(217 14.1 93.5)"/><ellipse cx="14.4" cy="85.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(269 14.4 85.4)"/><ellipse cx="14.1" cy="89.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(243 14.1 89.4)"/><ellipse cx="10.1" cy="85.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(226 10.1 85.4)"/><ellipse cx="11.7" cy="77.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(278 11.7 77.4)"/><ellipse cx="10.7" cy="81.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(252 10.7 81.3)"/><ellipse cx="7.4" cy="76.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(235 7.4 76.7)"/><ellipse cx="10.2" cy="69.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(287 10.2 69.1)"/><ellipse cx="8.7" cy="72.8" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(261 8.7 72.8)"/><ellipse cx="6.1" cy="67.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(244 6.1 67.6)"/><ellipse cx="10.1" cy="60.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(296 10.1 60.6)"/><ellipse cx="8.0" cy="64.0" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(270 8.0 64.0)"/><ellipse cx="6.3" cy="58.5" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(253 6.3 58.5)"/><ellipse cx="11.3" cy="52.2" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(305 11.3 52.2)"/><ellipse cx="8.7" cy="55.2" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(279 8.7 55.2)"/><ellipse cx="7.8" cy="49.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(262 7.8 49.6)"/><ellipse cx="13.8" cy="44.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(314 13.8 44.1)"/><ellipse cx="10.7" cy="46.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(288 10.7 46.7)"/><ellipse cx="10.8" cy="41.0" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(271 10.8 41.0)"/><ellipse cx="17.5" cy="36.5" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(323 17.5 36.5)"/><ellipse cx="14.1" cy="38.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(297 14.1 38.6)"/><ellipse cx="15.0" cy="32.9" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(280 15.0 32.9)"/><ellipse cx="22.4" cy="29.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(332 22.4 29.6)"/><ellipse cx="18.7" cy="31.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(306 18.7 31.1)"/><ellipse cx="20.5" cy="25.6" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(289 20.5 25.6)"/><ellipse cx="28.3" cy="23.5" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(341 28.3 23.5)"/><ellipse cx="24.4" cy="24.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(315 24.4 24.4)"/><ellipse cx="27.0" cy="19.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(298 27.0 19.3)"/><ellipse cx="35.1" cy="18.4" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(350 35.1 18.4)"/><ellipse cx="31.1" cy="18.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(324 31.1 18.7)"/><ellipse cx="34.5" cy="14.1" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(307 34.5 14.1)"/><ellipse cx="42.6" cy="14.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(359 42.6 14.4)"/><ellipse cx="38.6" cy="14.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(333 38.6 14.1)"/><ellipse cx="42.6" cy="10.1" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(316 42.6 10.1)"/><ellipse cx="50.6" cy="11.7" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(368 50.6 11.7)"/><ellipse cx="46.7" cy="10.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(342 46.7 10.7)"/><ellipse cx="51.3" cy="7.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(325 51.3 7.4)"/><ellipse cx="58.9" cy="10.2" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(377 58.9 10.2)"/><ellipse cx="55.2" cy="8.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(351 55.2 8.7)"/><ellipse cx="60.4" cy="6.1" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(334 60.4 6.1)"/><ellipse cx="67.4" cy="10.1" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(386 67.4 10.1)"/><ellipse cx="64.0" cy="8.0" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(360 64.0 8.0)"/><ellipse cx="69.5" cy="6.3" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(343 69.5 6.3)"/><ellipse cx="75.8" cy="11.3" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(395 75.8 11.3)"/><ellipse cx="72.8" cy="8.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(369 72.8 8.7)"/><ellipse cx="78.4" cy="7.8" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(352 78.4 7.8)"/><ellipse cx="83.9" cy="13.8" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(404 83.9 13.8)"/><ellipse cx="81.3" cy="10.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(378 81.3 10.7)"/><ellipse cx="87.0" cy="10.8" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(361 87.0 10.8)"/><ellipse cx="91.5" cy="17.5" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(413 91.5 17.5)"/><ellipse cx="89.4" cy="14.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(387 89.4 14.1)"/><ellipse cx="95.1" cy="15.0" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(370 95.1 15.0)"/><ellipse cx="98.4" cy="22.4" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(422 98.4 22.4)"/><ellipse cx="96.9" cy="18.7" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(396 96.9 18.7)"/><ellipse cx="102.4" cy="20.5" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(379 102.4 20.5)"/><ellipse cx="104.5" cy="28.3" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(431 104.5 28.3)"/><ellipse cx="103.6" cy="24.4" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(405 103.6 24.4)"/><ellipse cx="108.7" cy="27.0" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(388 108.7 27.0)"/><ellipse cx="109.6" cy="35.1" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(440 109.6 35.1)"/><ellipse cx="109.3" cy="31.1" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(414 109.3 31.1)"/><ellipse cx="113.9" cy="34.5" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(397 113.9 34.5)"/><ellipse cx="113.6" cy="42.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(449 113.6 42.6)"/><ellipse cx="113.9" cy="38.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(423 113.9 38.6)"/><ellipse cx="117.9" cy="42.6" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(406 117.9 42.6)"/><ellipse cx="116.3" cy="50.6" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(458 116.3 50.6)"/><ellipse cx="117.3" cy="46.7" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(432 117.3 46.7)"/><ellipse cx="120.6" cy="51.3" rx="2.2" ry="5.2" fill="#1f5130" transform="rotate(415 120.6 51.3)"/><ellipse cx="117.8" cy="58.9" rx="2.2" ry="5.2" fill="#2d6a3e" transform="rotate(467 117.8 58.9)"/><ellipse cx="119.3" cy="55.2" rx="2.2" ry="5.2" fill="#3b8150" transform="rotate(441 119.3 55.2)"/><circle cx="116.6" cy="83.2" r="2.1" fill="#c62828"/><circle cx="119.6" cy="85.2" r="2.1" fill="#c62828"/><circle cx="115.6" cy="86.4" r="2.1" fill="#c62828"/><circle cx="78.5" cy="118.1" r="2.1" fill="#c62828"/><circle cx="81.5" cy="120.1" r="2.1" fill="#c62828"/><circle cx="77.5" cy="121.3" r="2.1" fill="#c62828"/><circle cx="28.0" cy="106.9" r="2.1" fill="#c62828"/><circle cx="31.0" cy="108.9" r="2.1" fill="#c62828"/><circle cx="27.0" cy="110.1" r="2.1" fill="#c62828"/><circle cx="11.4" cy="44.8" r="2.1" fill="#c62828"/><circle cx="14.4" cy="46.8" r="2.1" fill="#c62828"/><circle cx="10.4" cy="48.0" r="2.1" fill="#c62828"/><circle cx="44.8" cy="11.4" r="2.1" fill="#c62828"/><circle cx="47.8" cy="13.4" r="2.1" fill="#c62828"/><circle cx="43.8" cy="14.6" r="2.1" fill="#c62828"/><circle cx="100.0" cy="21.1" r="2.1" fill="#c62828"/><circle cx="103.0" cy="23.1" r="2.1" fill="#c62828"/><circle cx="99.0" cy="24.3" r="2.1" fill="#c62828"/><circle cx="118.1" cy="49.5" r="2.1" fill="#c62828"/><circle cx="121.1" cy="51.5" r="2.1" fill="#c62828"/><circle cx="117.1" cy="52.7" r="2.1" fill="#c62828"/><g transform="translate(64 117)"><path d="M0 0 L-9 -5 L-9 5 Z M0 0 L9 -5 L9 5 Z" fill="#c62828"/><path d="M-1 1 L-5 9 M1 1 L5 9" stroke="#c62828" stroke-width="2" stroke-linecap="round"/><circle r="2.4" fill="#a61f1f"/></g></svg>
-        </div>
+    <main id="main" tabindex="-1" class="outline-none">
+      <!-- Profile -->
+      <section id="profile" aria-labelledby="name" class="layer layer-profile">
         <div>
-          <h1
-            class="text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl dark:text-white"
-          >
-            John Simmon Abastas
-          </h1>
-          <p class="mt-2 text-lg font-medium text-zinc-600 dark:text-zinc-300">
-            Backend Developer
-          </p>
-          <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-            Python · FastAPI · PostgreSQL · React
-          </p>
-        </div>
-        </div>
-        <p class="mt-8 text-lg text-zinc-600 dark:text-zinc-400">
-          I build APIs and the systems behind them: data models, auth,
-          caching, background jobs, tests and deployment. I graduated in 2026
-          with a BS in Computer Science from Laguna State Polytechnic
-          University, and I'm looking for my first full-time role as a junior
-          backend or full-stack developer.
-        </p>
-        <div class="mt-8 flex flex-wrap gap-3">
-          <a
-            href="mailto:abastasjohnsimmon@gmail.com"
-            class="inline-flex items-center gap-2 rounded-md bg-zinc-900 px-3.5 py-2 text-sm font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200"
-            ><svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-4 w-4"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-              />
+          <div class="grid grid-cols-[6rem_1fr] items-center gap-x-4 gap-y-3 sm:grid-cols-[10rem_1fr] sm:gap-x-5 sm:gap-y-0">
+            <img
+              src="./assets/images/avatar.webp"
+              alt="Portrait of John Simmon Abastas"
+              width="400"
+              height="400"
+              fetchpriority="high"
+              class="sm:row-span-2 h-24 w-24 object-cover shadow-xl shadow-black/60 sm:h-40 sm:w-40"
+            />
+            <h1 id="name" class="page-title sm:self-end">John Simmon Abastas</h1>
+            <div class="status-row col-span-2 sm:col-span-1 sm:col-start-2 sm:mt-1 sm:self-start sm:border-b sm:border-white/25 sm:pb-3">
+                    <span class="text-win">Open to work</span>
+                    <a href="https://github.com/johnsimmonay" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="h-4.5 w-4.5" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>GitHub: johnsimmonay</a>
+                    <a href="mailto:abastasjohnsimmon@gmail.com"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="h-6 w-6"><path d="M0 0h24v24H0z" fill="#2f7d3a"/><path d="M5 7.500h14v9.500H5zM5 8l7 5 7-5" fill="none" stroke="#fff" stroke-width="1.8"/></svg>Email me</a>
+                    <a href="./assets/images/Abastas_CV.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="h-5 w-5"><path d="M5 2h10l5 5v15H5z" fill="#93a0ab"/><path d="M8.5 11h8M8.5 14.500h8M8.5 18h5" stroke="#0b1420" stroke-width="1.5"/></svg>Resume</a>
+                    <a href="https://www.linkedin.com/in/abastas/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="h-5 w-5"><path d="M2 2h20v20H2z" fill="#93a0ab"/><path d="M7.5 10v7.500M11.5 17.500V10M11.5 13.500c0-4 5.5-4 5.5 0v4" fill="none" stroke="#0b1420" stroke-width="2"/><circle cx="7.5" cy="7" r="1.3" fill="#0b1420"/></svg>LinkedIn</a>
+                  </div>
+          </div>
+          <div class="mt-6 grid gap-1 sm:mt-10 lg:grid-cols-[1.05fr_1fr]">
+            <!-- User feed -->
+            <div class="panel p-5 sm:p-7">
+              <div class="crest crest-role">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 32 32"><path d="M5 5h22v9H5zM5 18h22v9H5z"/><path d="M9.5 9.5h.01M9.5 22.5h.01M14 9.5h9M14 22.5h9"/></svg>
+                <h2 class="item-title">Junior Backend Developer</h2>
+              </div>
+              <p class="mt-4 max-w-[58ch]">
+                I build APIs and the systems behind them: data models, auth,
+                caching, background jobs, tests and deployment.
+                Backend is my focus, and I use AI tools to help with frontend
+                work.
+              </p>
+              <p class="mt-4 max-w-[58ch]">
+                I'm still developing my skills and continuously learning, and
+                I'm looking for my first full-time backend or full-stack&nbsp;role.
+              </p>
+              <div id="education" class="mt-8 border-t border-white/15 pt-6">
+                <div class="crest crest-education">
+                  <svg aria-hidden="true" focusable="false" viewBox="0 0 32 32"><path d="M16 6l13 6-13 6-13-6z"/><path d="M8 15v7c3.5 4 12.5 4 16 0v-7M29 12v9"/></svg>
+                  <div>
+                    <h2 class="item-title">BS Computer Science</h2>
+                    <p>Laguna State Polytechnic University, <span class="whitespace-nowrap">2022 – 2026</span></p>
+                  </div>
+                </div>
+                <h3 class="mt-5 text-dim">Coursework</h3>
+                <ul class="mt-2 flex flex-wrap gap-2">
+                  <li class="tag">Software Engineering</li>
+                  <li class="tag">Artificial Intelligence</li>
+                  <li class="tag">Operating Systems</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-1">
+              <!-- Playstyle: self-rated shape, drawn from 5, 3, 3, 3, 2 out of 5 -->
+              <div class="panel col-span-2 p-5 sm:p-7">
+                <h2 class="panel-label">Playstyle</h2>
+                <svg viewBox="0 0 400 262" class="playstyle mx-auto block w-full max-w-[25rem]" aria-hidden="true" focusable="false">
+              <defs><radialGradient id="pent" gradientUnits="userSpaceOnUse" cx="200" cy="138" r="104"><stop offset="0" stop-color="#2d3138"/><stop offset=".5" stop-color="#4d5157"/><stop offset="1" stop-color="#7d8084"/></radialGradient></defs>
+              <polygon points="200.0,36.0 297.0,106.5 260.0,220.5 140.0,220.5 103.0,106.5" fill="url(#pent)"/>
+              <path d="M200 138L200.0 36.0M200 138L297.0 106.5M200 138L260.0 220.5M200 138L140.0 220.5M200 138L103.0 106.5" stroke="#5d6167"/>
+              <polygon points="200.0,87.0 248.5,122.2 230.0,179.3 170.0,179.3 151.5,122.2" fill="none" stroke="#666a70"/>
+              <g class="shape"><polygon points="200.0,36.0 258.2,119.1 236.0,187.5 164.0,187.5 161.2,125.4" fill="#ff9a4d" fill-opacity=".38" stroke="#ffb27a" stroke-width="2" stroke-linejoin="round"/><circle cx="200.0" cy="36.0" r="4.5" fill="#ffc89a"/><circle cx="258.2" cy="119.1" r="4.5" fill="#ffc89a"/><circle cx="236.0" cy="187.5" r="4.5" fill="#ffc89a"/><circle cx="164.0" cy="187.5" r="4.5" fill="#ffc89a"/><circle cx="161.2" cy="125.4" r="4.5" fill="#ffc89a"/></g>
+              <g fill="#b4bdc5" font-size="15" font-weight="500" letter-spacing=".6">
+                <text x="200" y="26" text-anchor="middle">BACKEND</text><text x="302" y="102">DATABASES</text><text x="266" y="242">FRONTEND</text><text x="134" y="242" text-anchor="end">TESTING</text><text x="98" y="102" text-anchor="end">SECURITY</text>
+              </g>
             </svg>
-            Email me</a
-          >
-          <a
-            href="./assets/images/Abastas_CV.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 rounded-md border border-zinc-200 px-3.5 py-2 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-400 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-zinc-600 dark:hover:text-white"
-            ><svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-4 w-4"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"
-              />
-            </svg>
-            Resume (PDF)</a
-          >
-          <a
-            href="https://github.com/johnsimmonay"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 rounded-md border border-zinc-200 px-3.5 py-2 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-400 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-zinc-600 dark:hover:text-white"
-            ><svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-4 w-4"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-              />
-            </svg>
-            GitHub</a
-          >
-          <a
-            href="https://www.linkedin.com/in/abastas/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 rounded-md border border-zinc-200 px-3.5 py-2 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-400 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-zinc-600 dark:hover:text-white"
-            ><svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-4 w-4"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
-              />
-            </svg>
-            LinkedIn</a
-          >
+                <p class="sr-only">
+                  Focus, strongest first: Backend; then Databases, Frontend and
+                  Testing; then Security.
+                </p>
+                <p class="mt-2 flex flex-wrap items-center justify-between gap-x-4 text-dim">
+                  <span>Self-rated focus, not a test score</span>
+                  <span class="flex items-center gap-1.5 font-medium text-bright" aria-hidden="true"
+                    ><svg viewBox="0 0 10 10" class="h-2.5 w-2.5"><circle cx="5" cy="5" r="5" fill="#ff9a4d"/></svg>johnsimmonay</span
+                  >
+                </p>
+              </div>
+              <p class="panel stat"><span>Language</span> <b>Python</b></p>
+              <p class="panel stat"><span>Framework</span> <b>FastAPI</b></p>
+              <p class="panel stat"><span>Database</span> <b>PostgreSQL</b></p>
+              <p class="panel stat"><span>Frontend</span> <b>React</b></p>
+            </div>
+          </div>
         </div>
       </section>
 
       <!-- Experience -->
-      <section
-        id="experience"
-        aria-labelledby="experience-title"
-        class="border-t border-zinc-100 py-16 dark:border-zinc-900"
-      >
-        <h2 id="experience-title" class="section-title">Experience</h2>
-        <article>
-          <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-            <h3 class="font-semibold text-zinc-900 dark:text-white">
-              Frontend Developer Intern · SupSoft Tech
-            </h3>
-            <p class="text-sm text-zinc-500 dark:text-zinc-400">
-              Jan – Apr 2026 · Remote
+      <section id="experience" aria-labelledby="experience-title" class="layer">
+        <div>
+          <h2 id="experience-title" class="section-title">Experience</h2>
+          <article class="mt-6 border-t border-white/20 pt-6">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-6">
+              <h3 class="item-title">Frontend Developer Intern · <span class="whitespace-nowrap">SupSoft Tech</span></h3>
+              <p class="text-dim">Jan – Apr 2026 · Remote</p>
+            </div>
+            <p class="mt-3">
+              Built the frontend of <span class="text-bright">Inturn</span>, an
+              intern management system, as part of a remote team.
             </p>
-          </div>
-          <p class="mt-2">
-            Built the frontend of
-            <strong class="font-medium text-zinc-900 dark:text-white"
-              >Inturn</strong
-            >, an intern management system, as part of a remote team.
-          </p>
-          <ul
-            class="mt-3 list-disc space-y-1.5 pl-5 marker:text-zinc-400 dark:marker:text-zinc-600"
-          >
-            <li>
-              Turned UI/UX designs into responsive React pages.
-            </li>
-            <li>
-              Built reusable UI components and role-based navigation used
-              across the app.
-            </li>
-            <li>
-              Added client-side form validation to catch invalid input before
-              submission.
-            </li>
-            <li>
-              Worked in a team Git workflow to troubleshoot issues and keep the
-              code maintainable.
-            </li>
-          </ul>
-          <ul
-            class="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400"
-            aria-label="Tech stack"
-          >
-            <li>React</li>
-            <li>JavaScript</li>
-            <li>Tailwind CSS</li>
-          </ul>
-          <p class="mt-4 text-sm">
-            <a
-              href="https://github.com/johnsimmonay/InTurn"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="link"
-              >Inturn source on GitHub</a
-            >
-          </p>
-        </article>
+            <ul class="points mt-4">
+              <li>Built 9 responsive admin pages in React and Tailwind CSS for an intern management web app.</li>
+              <li>Wrote a reusable form validation hook and validation rules, used on 7 admin forms to catch bad input.</li>
+              <li>Built shared UI components (data table, pagination, modals, confirm dialogs, toasts) for all admin pages.</li>
+              <li>Added app-wide light and dark themes with a React context that saves the user's preference.</li>
+              <li>Set up role-based routing that sends admins and interns to separate dashboards.</li>
+              <li>Worked in a team of four using feature branches and pull requests.</li>
+            </ul>
+            <ul class="mt-5 flex flex-wrap gap-x-4 text-dim" aria-label="Tools used">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </article>
+        </div>
       </section>
 
       <!-- Projects -->
-      <section
-        id="projects"
-        aria-labelledby="projects-title"
-        class="border-t border-zinc-100 py-16 dark:border-zinc-900"
-      >
-        <h2 id="projects-title" class="section-title">Projects</h2>
-        <article>
-          <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-            <h3 class="font-semibold text-zinc-900 dark:text-white">
-              JobTrail
-            </h3>
-            <p class="text-sm text-zinc-500 dark:text-zinc-400">
-              Personal project · Oct 2026 – present
-            </p>
+      <section id="projects" aria-labelledby="projects-title" class="layer layer-projects">
+        <div class="shadow-2xl shadow-black/50">
+          <div class="panel px-4 py-5 sm:px-12">
+            <h2 id="projects-title" class="section-title">Projects</h2>
           </div>
-          <p class="mt-2">
-            A REST API for tracking job applications, with a React web app on
-            top. Built with FastAPI, PostgreSQL and Redis.
-          </p>
-          <ul
-            class="mt-3 list-disc space-y-1.5 pl-5 marker:text-zinc-400 dark:marker:text-zinc-600"
-          >
-            <li>
-              Built the API in FastAPI with Pydantic validation and a router/service layout.
-            </li>
-            <li>
-              Modeled data in PostgreSQL with SQLAlchemy and versioned schema changes with Alembic.
-            </li>
-            <li>
-              Added sign-up and login with argon2 password hashing and JWTs, scoping each user&rsquo;s data to its owner.
-            </li>
-            <li>
-              Added filtering, search and pagination to the applications endpoint.
-            </li>
-            <li>
-              Cached list results in Redis with versioned keys, so creates, edits and deletes invalidate stale pages instantly.
-            </li>
-            <li>
-              Scheduled follow-up reminders as background jobs with Redis and an RQ worker.
-            </li>
-            <li>
-              Added structured logging and request-logging middleware that records method, path, status and response time.
-            </li>
-            <li>
-              Containerized the API, PostgreSQL, Redis and the worker with Docker Compose.
-            </li>
-            <li>
-              Wrote 60+ pytest tests on a separate test database, run on every push and PR by GitHub Actions.
-            </li>
-            <li>
-              Deployed the API and a React + TypeScript web app (built with AI assistance) on Render and Neon.
-            </li>
-          </ul>
-          <ul
-            class="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400"
-            aria-label="Tech stack"
-          >
-            <li>Python</li>
-            <li>FastAPI</li>
-            <li>PostgreSQL</li>
-            <li>SQLAlchemy</li>
-            <li>Redis</li>
-            <li>Docker</li>
-            <li>pytest</li>
-            <li>GitHub Actions</li>
-            <li>React</li>
-            <li>TypeScript</li>
-          </ul>
-          <p class="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-            <a
-              href="https://jobtrail-1-4zhl.onrender.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="link"
-              >JobTrail live demo</a
-            >
-            <a
-              href="https://github.com/johnsimmonay/JobTrail"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="link"
-              >JobTrail source on GitHub</a
-            >
-          </p>
-        </article>
-        <article class="mt-12">
-          <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-            <h3 class="font-semibold text-zinc-900 dark:text-white">
-              LabelCheck
-            </h3>
-            <p class="text-sm text-zinc-500 dark:text-zinc-400">
-              Undergraduate thesis · Dec 2025
-            </p>
+          <div class="bg-[#02080dcc]">
+            <div class="cols panel-label hidden! px-12 py-2 md:grid!" aria-hidden="true">
+              <span class="col-span-2">Project</span><span>Status</span><span>Date</span><span>Type</span>
+            </div>
+            <details class="match" open>
+              <summary class="cols">
+                <img src="./assets/images/jobtrail-icon.svg" alt="" width="48" height="48" class="h-12 w-12 rounded-[22%] object-cover" />
+                <h3 class="item-title">JobTrail</h3>
+                <span class="cell font-medium text-win">Live</span>
+                <span class="cell">Oct 2026 – present</span>
+                <span class="cell">Personal project</span>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" class="chevron" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg>
+              </summary>
+              <div class="match-body">
+              <div class="px-4 pt-2 pb-8 sm:px-12">
+                <ul class="points">
+                  <li>Built a FastAPI REST API for tracking job applications with Pydantic validation and a router/service layout, modeling data in PostgreSQL with SQLAlchemy and versioning schema changes in Alembic.</li>
+                  <li>Built registration and login with argon2 password hashing and JWT tokens, scoping each user's data to its owner.</li>
+                  <li>Added filtering, search and pagination to the job applications endpoint, and cached list results in Redis with versioned keys, so creates, edits and deletes invalidate stale pages instantly.</li>
+                  <li>Scheduled follow-up reminders as background jobs with Redis and an RQ worker, and added structured logging with a request-logging middleware that records method, path, status and response time.</li>
+                  <li>Containerized the API, PostgreSQL, Redis and the worker with Docker Compose, and wrote 60+ pytest tests on a separate test database, run on every push and PR by GitHub Actions CI.</li>
+                  <li>Deployed the API and a React + TypeScript web app (built with AI assistance) on Render and Neon.</li>
+                </ul>
+                <p class="mt-5 text-dim">
+                  Python, FastAPI, PostgreSQL, SQLAlchemy, Redis, Docker,
+                  pytest, GitHub Actions, React, TypeScript
+                </p>
+                <p class="mt-5 flex flex-wrap gap-3">
+                  <a href="https://jobtrail-1-4zhl.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn">Open live demo</a>
+                  <a href="https://github.com/johnsimmonay/JobTrail" target="_blank" rel="noopener noreferrer" class="btn">View JobTrail code</a>
+                </p>
+              </div>
+              </div>
+            </details>
+            <details class="match">
+              <summary class="cols">
+                <img src="./assets/images/mobile_app.png" alt="" width="48" height="48" class="h-12 w-12 rounded-[22%] object-cover" />
+                <h3 class="item-title">LabelCheck</h3>
+                <span class="cell font-medium text-win">Completed</span>
+                <span class="cell">Dec 2025</span>
+                <span class="cell">Undergraduate thesis</span>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" class="chevron" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg>
+              </summary>
+              <div class="match-body">
+              <div class="px-4 pt-2 pb-8 sm:px-12">
+                <ul class="points">
+                  <li>Developed a mobile app that reads food labels with OCR and flags nutrients against threshold rules.</li>
+                  <li>Integrated Google Cloud Vision API to turn label images into structured text for processing.</li>
+                  <li>Built backend services and REST APIs for authentication, user management and nutrition data.</li>
+                  <li>Applied data preprocessing to clean and organize extracted nutritional information.</li>
+                  <li>Implemented secure authentication using JWT, bcrypt and role-based authorization.</li>
+                  <li>Deployed backend services to a cloud-hosted environment.</li>
+                </ul>
+                <p class="mt-5 text-dim">
+                  React Native, TypeScript, Node.js, Express, PostgreSQL,
+                  Google Cloud Vision
+                </p>
+                <p class="mt-5">
+                  <a href="https://github.com/johnsimmonay/ThesisFinal" target="_blank" rel="noopener noreferrer" class="btn">View LabelCheck code</a>
+                </p>
+              </div>
+              </div>
+            </details>
           </div>
-          <p class="mt-2">
-            A mobile scanner that reads food nutrition labels with OCR and
-            flags nutrients against threshold rules for nutritional
-            compliance.
-          </p>
-          <ul
-            class="mt-3 list-disc space-y-1.5 pl-5 marker:text-zinc-400 dark:marker:text-zinc-600"
-          >
-            <li>
-              Integrated the Google Cloud Vision API to turn label images into structured text.
-            </li>
-            <li>
-              Cleaned and organized the extracted nutrition data before checking it against the rules.
-            </li>
-            <li>
-              Built backend services and REST APIs for authentication, user management and nutrition data.
-            </li>
-            <li>
-              Implemented secure authentication with JWT, bcrypt and role-based authorization.
-            </li>
-            <li>
-              Deployed the backend services to a cloud-hosted environment.
-            </li>
-          </ul>
-          <ul
-            class="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400"
-            aria-label="Tech stack"
-          >
-            <li>React Native</li>
-            <li>TypeScript</li>
-            <li>Node.js</li>
-            <li>Express</li>
-            <li>PostgreSQL</li>
-            <li>Google Cloud Vision</li>
-          </ul>
-          <p class="mt-4 text-sm">
-            <a
-              href="https://github.com/johnsimmonay/ThesisFinal"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="link"
-              >LabelCheck source on GitHub</a
-            >
-          </p>
-        </article>
+          <div class="flex flex-wrap items-center gap-x-8 gap-y-4 bg-[#15161f] bg-linear-to-r from-[#5a4316] to-[#15161f] to-45% px-4 py-5 sm:px-12">
+            <p class="panel-label text-bright">Hiring?</p>
+            <p class="flex-1 basis-60 font-medium text-brass">
+              I'm open to junior backend and full-stack roles.
+            </p>
+            <a href="mailto:abastasjohnsimmon@gmail.com" class="btn">Email me</a>
+          </div>
+        </div>
       </section>
 
       <!-- Skills -->
-      <section
-        id="skills"
-        aria-labelledby="skills-title"
-        class="border-t border-zinc-100 py-16 dark:border-zinc-900"
-      >
-        <h2 id="skills-title" class="section-title">Skills</h2>
-        <dl class="grid gap-x-6 gap-y-3 sm:grid-cols-[10rem_1fr]">
-          <dt class="font-medium text-zinc-900 dark:text-white">Languages</dt>
-          <dd class="-mt-2 sm:mt-0">
-            Python, TypeScript, JavaScript (ES6+), SQL, HTML, CSS
-          </dd>
-          <dt class="font-medium text-zinc-900 dark:text-white">Frameworks</dt>
-          <dd class="-mt-2 sm:mt-0">
-            FastAPI, Node.js, Express, React, React Native, Tailwind CSS
-          </dd>
-          <dt class="font-medium text-zinc-900 dark:text-white">Databases</dt>
-          <dd class="-mt-2 sm:mt-0">
-            PostgreSQL, Redis
-          </dd>
-          <dt class="font-medium text-zinc-900 dark:text-white">Tools</dt>
-          <dd class="-mt-2 sm:mt-0">
-            Git, GitHub, GitHub Actions, Docker, pytest, VS Code, Claude Code, Cursor, ChatGPT
-          </dd>
-        </dl>
+      <section id="skills" aria-labelledby="skills-title" class="layer">
+        <div>
+          <h2 id="skills-title" class="section-title">Skills</h2>
+          <dl class="mt-6 divide-y divide-white/10 border-t border-white/20">
+          <div class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr]">
+            <dt class="text-dim">Languages</dt>
+            <dd class="text-bright">Python, TypeScript, JavaScript (ES6+), SQL, HTML, CSS</dd>
+          </div>
+          <div class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr]">
+            <dt class="text-dim">Frameworks</dt>
+            <dd class="text-bright">FastAPI, Node.js, Express, React, React Native, Tailwind CSS</dd>
+          </div>
+          <div class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr]">
+            <dt class="text-dim">Databases</dt>
+            <dd class="text-bright">PostgreSQL, Redis</dd>
+          </div>
+          <div class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr]">
+            <dt class="text-dim">Tools</dt>
+            <dd class="text-bright">Git, GitHub, GitHub Actions, Docker, pytest, VS Code, Claude Code, Cursor, ChatGPT</dd>
+          </div>
+          </dl>
+        </div>
       </section>
 
-      <!-- Education & certifications -->
-      <section
-        id="education"
-        aria-labelledby="education-title"
-        class="border-t border-zinc-100 py-16 dark:border-zinc-900"
-      >
-        <h2 id="education-title" class="section-title">Education</h2>
-        <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-          <h3 class="font-semibold text-zinc-900 dark:text-white">
-            BS Computer Science
-          </h3>
-          <p class="text-sm text-zinc-500 dark:text-zinc-400">
-            2022 – 2026
+      <!-- Certifications -->
+      <section id="certs" aria-labelledby="certs-title" class="layer">
+        <div>
+          <h2 id="certs-title" class="section-title">Certifications</h2>
+          <p class="mt-1 text-dim">LinkedIn Learning, 2026</p>
+          <ul class="mt-6 grid gap-x-12 border-t border-white/20 pt-4 text-bright md:grid-cols-2">
+            <li class="py-2">JavaScript Essential Training</li>
+            <li class="py-2">Level Up JavaScript</li>
+            <li class="py-2">Introduction to Web APIs</li>
+            <li class="py-2">MERN Essential Training</li>
+            <li class="py-2">Learning Full-Stack JavaScript Development: MongoDB, Node, and React</li>
+            <li class="py-2">Microsoft Azure AI Essentials: Workloads and Machine Learning on Azure</li>
+          </ul>
+          <p class="mt-5">
+            <a href="https://www.linkedin.com/in/abastas/details/certifications/" target="_blank" rel="noopener noreferrer" class="link">See all certifications on LinkedIn</a>
           </p>
         </div>
-        <p class="mt-1">Laguna State Polytechnic University</p>
-        <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-          Relevant coursework: Software Engineering, Artificial Intelligence,
-          Operating Systems
-        </p>
-
-        <h3 class="mt-10 font-semibold text-zinc-900 dark:text-white">
-          Certifications
-        </h3>
-        <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-          LinkedIn Learning · 2026
-        </p>
-        <ul class="mt-3 list-disc space-y-1.5 pl-5 marker:text-zinc-400 dark:marker:text-zinc-600">
-          <li>JavaScript Essential Training</li>
-          <li>Level Up JavaScript</li>
-          <li>Introduction to Web APIs</li>
-          <li>MERN Essential Training</li>
-          <li>Learning Full-Stack JavaScript Development: MongoDB, Node, and React</li>
-          <li>Microsoft Azure AI Essentials: Workloads and Machine Learning on Azure</li>
-        </ul>
-        <p class="mt-4 text-sm">
-          <a
-            href="https://www.linkedin.com/in/abastas/details/certifications/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="link"
-            >See all certifications on LinkedIn</a
-          >
-        </p>
-      </section>
-
-      <!-- Contact -->
-      <section
-        id="contact"
-        aria-labelledby="contact-title"
-        class="border-t border-zinc-100 py-16 dark:border-zinc-900"
-      >
-        <h2 id="contact-title" class="section-title">Contact</h2>
-        <p class="text-lg text-zinc-900 dark:text-white">
-          I'm open to junior backend and full-stack roles. Email is the fastest
-          way to reach me.
-        </p>
-        <p class="mt-4">
-          <a
-            href="mailto:abastasjohnsimmon@gmail.com"
-            class="link font-medium text-zinc-900 dark:text-white"
-            >abastasjohnsimmon@gmail.com</a
-          >
-        </p>
       </section>
     </main>
 
-    <footer
-      class="mx-auto max-w-2xl px-6 pb-12 text-sm text-zinc-500 dark:text-zinc-400"
-    >
-      <p>
-        &copy; 2026 John Simmon Abastas<span id="holiday-note" hidden>
-          · Happy holidays ❄</span
-        >
-      </p>
+    <footer id="contact" class="bg-[#02050c] px-3 py-10 sm:px-6">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-x-10 gap-y-6">
+        <div>
+          <p class="text-dim">Email is the fastest way to reach me.</p>
+          <a href="mailto:abastasjohnsimmon@gmail.com" class="link break-all">abastasjohnsimmon@gmail.com</a>
+        </div>
+        <div class="text-dim">
+          <p>&copy; 2026 John Simmon Abastas.<span id="holiday-note" hidden> Happy holidays ❄</span></p>
+          <p>Inspired by the Dota 2 profile page. Not affiliated with Valve.</p>
+        </div>
+      </div>
     </footer>
 
-    <script>
-      const toggle = document.getElementById("theme-toggle");
-      const root = document.documentElement;
-      const syncLabel = () =>
-        toggle.setAttribute(
-          "aria-label",
-          root.classList.contains("dark")
-            ? "Switch to light theme"
-            : "Switch to dark theme",
-        );
-      syncLabel();
-      toggle.addEventListener("click", () => {
-        const dark = root.classList.toggle("dark");
-        try {
-          localStorage.setItem("theme", dark ? "dark" : "light");
-        } catch (e) {}
-        syncLabel();
-      });
-    </script>
+    <dialog id="email-dialog" aria-labelledby="email-title" class="email-dialog">
+      <h2 id="email-title" class="item-title">Email me</h2>
+      <p id="email-address" class="mt-2 break-all">abastasjohnsimmon@gmail.com</p>
+      <div class="mt-5 grid gap-2">
+        <button type="button" id="email-copy" class="btn btn-green">Copy address</button>
+        <a
+          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abastasjohnsimmon@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn"
+          >Open in Gmail</a
+        >
+        <a href="mailto:abastasjohnsimmon@gmail.com" data-direct class="btn">Use my email app</a>
+      </div>
+      <p id="email-status" role="status" class="mt-3 min-h-[1.55em] text-center text-win"></p>
+      <button type="button" id="email-close" aria-label="Close" class="absolute top-3 right-3 grid h-11 w-11 cursor-pointer place-items-center text-dim hover:text-bright">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l12 12M16 4L4 16"/></svg>
+      </button>
+    </dialog>
+
+    <button
+      id="snow-toggle"
+      type="button"
+      hidden
+      class="fixed right-3 bottom-3 z-40 cursor-pointer bg-[#0b1420e6] p-2.5 text-dim hover:text-bright aria-pressed:text-bright"
+      aria-label="Snow"
+      aria-pressed="true"
+    >
+      <svg aria-hidden="true" focusable="false" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M3.34 17L20.66 7M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.6 10.3l3.4-.9-.9-3.4M17.9 18l-.9-3.4 3.4-.9M3.6 13.7l3.4.9-.9 3.4M17.9 6l-.9 3.4 3.4.9"/></svg>
+    </button>
+
+    <script src="./assets/nav.js" defer></script>
+    <script src="./assets/email.js" defer></script>
+    <script src="./assets/projects.js" defer></script>
     <script src="./assets/snow.js" defer></script>
   </body>
 </html>
