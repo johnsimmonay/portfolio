@@ -217,6 +217,39 @@
         font-weight: 600;
     }
 
+    /* Framed icon beside the role and degree */
+    .crest {
+        @apply flex items-center gap-4;
+    }
+
+    .crest svg {
+        @apply h-14 w-14 shrink-0 p-3;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        border: 1px solid currentColor;
+        box-shadow: 0 0 0 3px #010713 inset, 0 0 18px -4px currentColor;
+    }
+
+    .crest-role svg {
+        color: var(--color-orange);
+        background: linear-gradient(135deg, #5b3216, #1d1512);
+    }
+
+    .crest-education svg {
+        color: #8fb7e8;
+        background: linear-gradient(135deg, #1d3a66, #0d1830);
+    }
+
+    .tag {
+        @apply px-3 py-1;
+        background: #ffffff0f;
+        border-left: 2px solid #8fb7e8;
+        font-size: var(--text-label);
+    }
+
     /* Playstyle graph grows once from its centre on load */
     .playstyle .shape {
         transform-origin: 200px 138px;
@@ -263,10 +296,14 @@
         @apply h-5 w-5 text-dim;
         grid-column: -2;
         grid-row: 1;
-        transition: transform 0.2s;
+        transition: transform 0.32s cubic-bezier(0.3, 0, 0.1, 1);
     }
 
-    .match[open] .chevron {
+    .match-body {
+        overflow: hidden;
+    }
+
+    .match[open]:not(.closing) .chevron {
         transform: rotate(180deg);
     }
 

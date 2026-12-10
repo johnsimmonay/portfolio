@@ -14,6 +14,7 @@ Open `index.html` in a browser, or serve the folder with any static server.
 
 - `assets/snow.js` adds snow from Nov 24 to Jan 6. Add `?snow=1` to preview it.
 - `assets/nav.js` highlights the current section in the navigation.
+- `assets/projects.js` animates the project rows; without JavaScript they still open instantly.
 - The Playstyle graph is inline SVG in `index.html`. Its shape is self-rated, not measured.
 
 Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation.

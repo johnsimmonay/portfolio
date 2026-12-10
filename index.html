@@ -75,7 +75,10 @@
           <div class="mt-6 grid gap-1 sm:mt-10 lg:grid-cols-[1.05fr_1fr]">
             <!-- User feed -->
             <div class="panel p-5 sm:p-7">
-              <h2 class="item-title">Backend Developer</h2>
+              <div class="crest crest-role">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 32 32"><path d="M5 5h22v9H5zM5 18h22v9H5z"/><path d="M9.5 9.5h.01M9.5 22.5h.01M14 9.5h9M14 22.5h9"/></svg>
+                <h2 class="item-title">Backend Developer</h2>
+              </div>
               <p class="mt-4 max-w-[58ch]">
                 I build APIs and the systems behind them: data models, auth,
                 caching, background jobs, tests and deployment.
@@ -86,12 +89,19 @@
                 full-stack developer.
               </p>
               <div id="education" class="mt-8 border-t border-white/15 pt-6">
-                <h2 class="item-title">BS Computer Science</h2>
-                <p>Laguna State Polytechnic University, <span class="whitespace-nowrap">2022 – 2026</span></p>
-                <p class="mt-3 text-balance text-dim">
-                  Coursework: Software Engineering, Artificial Intelligence,
-                  Operating Systems
-                </p>
+                <div class="crest crest-education">
+                  <svg aria-hidden="true" focusable="false" viewBox="0 0 32 32"><path d="M16 6l13 6-13 6-13-6z"/><path d="M8 15v7c3.5 4 12.5 4 16 0v-7M29 12v9"/></svg>
+                  <div>
+                    <h2 class="item-title">BS Computer Science</h2>
+                    <p>Laguna State Polytechnic University, <span class="whitespace-nowrap">2022 – 2026</span></p>
+                  </div>
+                </div>
+                <h3 class="mt-5 text-dim">Coursework</h3>
+                <ul class="mt-2 flex flex-wrap gap-2">
+                  <li class="tag">Software Engineering</li>
+                  <li class="tag">Artificial Intelligence</li>
+                  <li class="tag">Operating Systems</li>
+                </ul>
               </div>
             </div>
 
@@ -140,15 +150,15 @@
             </div>
             <p class="mt-3">
               Built the frontend of <span class="text-bright">Inturn</span>, an
-              intern management web app, in a team of four using feature
-              branches and pull requests.
+              intern management system, as part of a remote team.
             </p>
             <ul class="points mt-4">
-              <li>Built 9 responsive admin pages in React and Tailwind CSS.</li>
-              <li>Built the shared components those pages use: data table, pagination, modals, confirm dialogs and toasts.</li>
-              <li>Wrote a reusable form validation hook that catches bad input on 7 admin forms.</li>
-              <li>Set up role-based routing, so admins and interns each land on their own dashboard.</li>
-              <li>Added light and dark themes that remember each user's choice.</li>
+              <li>Built 9 responsive admin pages in React and Tailwind CSS for an intern management web app.</li>
+              <li>Wrote a reusable form validation hook and validation rules, used on 7 admin forms to catch bad input.</li>
+              <li>Built shared UI components (data table, pagination, modals, confirm dialogs, toasts) for all admin pages.</li>
+              <li>Added app-wide light and dark themes with a React context that saves the user's preference.</li>
+              <li>Set up role-based routing that sends admins and interns to separate dashboards.</li>
+              <li>Worked in a team of four using feature branches and pull requests.</li>
             </ul>
             <ul class="mt-5 flex flex-wrap gap-x-4 text-dim" aria-label="Tools used">
               <li>React</li>
@@ -178,6 +188,7 @@
                 <span class="cell">Personal project</span>
                 <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" class="chevron" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg>
               </summary>
+              <div class="match-body">
               <div class="px-4 pt-2 pb-8 sm:px-12">
                 <ul class="points">
                   <li>Built a FastAPI REST API for tracking job applications with Pydantic validation and a router/service layout, modeling data in PostgreSQL with SQLAlchemy and versioning schema changes in Alembic.</li>
@@ -196,6 +207,7 @@
                   <a href="https://github.com/johnsimmonay/JobTrail" target="_blank" rel="noopener noreferrer" class="btn">View JobTrail code</a>
                 </p>
               </div>
+              </div>
             </details>
             <details class="match">
               <summary class="cols">
@@ -206,6 +218,7 @@
                 <span class="cell">Undergraduate thesis</span>
                 <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" class="chevron" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg>
               </summary>
+              <div class="match-body">
               <div class="px-4 pt-2 pb-8 sm:px-12">
                 <ul class="points">
                   <li>Developed a mobile app that reads food labels with OCR and flags nutrients against threshold rules.</li>
@@ -223,14 +236,15 @@
                   <a href="https://github.com/johnsimmonay/ThesisFinal" target="_blank" rel="noopener noreferrer" class="btn">View LabelCheck code</a>
                 </p>
               </div>
+              </div>
             </details>
           </div>
           <div class="flex flex-wrap items-center gap-x-8 gap-y-4 bg-[#15161f] bg-linear-to-r from-[#5a4316] to-[#15161f] to-45% px-4 py-5 sm:px-12">
-            <p class="panel-label text-bright">See more code</p>
+            <p class="panel-label text-bright">Hiring?</p>
             <p class="flex-1 basis-60 font-medium text-brass">
-              My other public repositories are on GitHub.
+              I'm open to junior backend and full-stack roles.
             </p>
-            <a href="https://github.com/johnsimmonay?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn">View GitHub</a>
+            <a href="mailto:abastasjohnsimmon@gmail.com" class="btn">Email me</a>
           </div>
         </div>
       </section>
@@ -305,6 +319,7 @@
     </button>
 
     <script src="./assets/nav.js" defer></script>
+    <script src="./assets/projects.js" defer></script>
     <script src="./assets/snow.js" defer></script>
   </body>
 </html>
