@@ -3,21 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>John Simmon Abastas — Backend Developer</title>
+    <title>John Simmon Abastas — Junior Backend Developer</title>
     <meta
       name="description"
-      content="John Simmon Abastas is a backend developer and Computer Science graduate who builds APIs with Python, FastAPI and PostgreSQL. Open to junior backend and full-stack roles."
+      content="John Simmon Abastas is a junior backend developer and Computer Science graduate who builds APIs with Python, FastAPI and PostgreSQL. Open to junior backend and full-stack roles."
     />
     <meta name="author" content="John Simmon Abastas" />
     <meta name="theme-color" content="#050a16" />
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="John Simmon Abastas — Backend Developer"
+      content="John Simmon Abastas — Junior Backend Developer"
     />
     <meta
       property="og:description"
-      content="Backend developer and CS graduate. Python, FastAPI, PostgreSQL, Redis. Open to junior backend and full-stack roles."
+      content="Junior backend developer and CS graduate. Python, FastAPI, PostgreSQL, Redis. Open to junior backend and full-stack roles."
     />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
@@ -77,16 +77,17 @@
             <div class="panel p-5 sm:p-7">
               <div class="crest crest-role">
                 <svg aria-hidden="true" focusable="false" viewBox="0 0 32 32"><path d="M5 5h22v9H5zM5 18h22v9H5z"/><path d="M9.5 9.5h.01M9.5 22.5h.01M14 9.5h9M14 22.5h9"/></svg>
-                <h2 class="item-title">Backend Developer</h2>
+                <h2 class="item-title">Junior Backend Developer</h2>
               </div>
               <p class="mt-4 max-w-[58ch]">
                 I build APIs and the systems behind them: data models, auth,
                 caching, background jobs, tests and deployment.
+                Backend is my focus, and I use AI tools to help with frontend
+                work.
               </p>
               <p class="mt-4 max-w-[58ch]">
                 I'm still developing my skills and continuously learning, and
-                I'm looking for my first full-time role as a junior backend or
-                full-stack developer.
+                I'm looking for my first full-time backend or full-stack&nbsp;role.
               </p>
               <div id="education" class="mt-8 border-t border-white/15 pt-6">
                 <div class="crest crest-education">
@@ -307,6 +308,24 @@
       </div>
     </footer>
 
+    <dialog id="email-dialog" aria-labelledby="email-title" class="email-dialog">
+      <h2 id="email-title" class="item-title">Email me</h2>
+      <p id="email-address" class="mt-2 break-all">abastasjohnsimmon@gmail.com</p>
+      <div class="mt-5 grid gap-2">
+        <button type="button" id="email-copy" class="btn btn-green">Copy address</button>
+        <a
+          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abastasjohnsimmon@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn"
+          >Open in Gmail</a
+        >
+        <a href="mailto:abastasjohnsimmon@gmail.com" data-direct class="btn">Use my email app</a>
+        <button type="button" id="email-close" class="cursor-pointer py-2 text-dim hover:text-bright">Close</button>
+      </div>
+      <p id="email-status" role="status" class="min-h-[1.55em] text-center text-win"></p>
+    </dialog>
+
     <button
       id="snow-toggle"
       type="button"
@@ -319,6 +338,7 @@
     </button>
 
     <script src="./assets/nav.js" defer></script>
+    <script src="./assets/email.js" defer></script>
     <script src="./assets/projects.js" defer></script>
     <script src="./assets/snow.js" defer></script>
   </body>

@@ -326,9 +326,40 @@
         letter-spacing: 0.06em;
     }
 
+    button.btn {
+        cursor: pointer;
+    }
+
     .btn:hover {
         background: linear-gradient(#5a636d, #3a424b);
     }
+
+    .btn-green {
+        background: linear-gradient(#2f7d3a, #226030);
+        border-color: #58a864;
+    }
+
+    .btn-green:hover {
+        background: linear-gradient(#337f3e, #2a6d38);
+    }
+
+    .email-dialog {
+        @apply m-auto w-[min(24rem,calc(100vw-1.5rem))] p-6 text-ink;
+        background: #0a1424;
+        border: 1px solid #ffffff33;
+    }
+
+    .email-dialog::backdrop {
+        background: #02050cc7;
+    }
+
+    .email-dialog[open] {
+        animation: appear 0.18s ease-out;
+    }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(0.5rem); }
 }
 
 @keyframes grow {
