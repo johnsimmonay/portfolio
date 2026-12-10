@@ -7,7 +7,6 @@
   var inSeason = (m === 10 && d >= 24) || m === 11 || (m === 0 && d <= 6);
   if (!inSeason && !/[?&]snow=1\b/.test(location.search)) return;
 
-  var root = document.documentElement;
   var reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var saved = null;
   try { saved = localStorage.getItem("snow"); } catch (e) {}
@@ -87,7 +86,6 @@
     var dt = last ? Math.min((t - last) / 1000, 0.05) : 0;
     last = t;
     ctx.clearRect(0, 0, w, h);
-    var color = root.classList.contains("dark") ? "255,255,255" : "100,116,139";
     for (var i = 0; i < flakes.length; i++) {
       var f = flakes[i];
       f.y += f.speed * dt;
@@ -98,7 +96,7 @@
         continue;
       }
       f.angle += f.spin * dt;
-      drawFlake(x, f.y, f.r, f.angle, "rgba(" + color + "," + f.alpha + ")");
+      drawFlake(x, f.y, f.r, f.angle, "rgba(255,255,255," + f.alpha + ")");
     }
     raf = requestAnimationFrame(frame);
   }

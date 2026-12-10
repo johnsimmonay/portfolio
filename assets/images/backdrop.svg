@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMin slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f5a57"/><stop offset=".48" stop-color="#2c3f4d"/><stop offset="1" stop-color="#6a3a2f"/></linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#274a49"/><stop offset=".5" stop-color="#263743"/><stop offset="1" stop-color="#51302b"/></linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d3838"/><stop offset=".5" stop-color="#1d2a34"/><stop offset="1" stop-color="#392523"/></linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#152729"/><stop offset=".5" stop-color="#151e26"/><stop offset="1" stop-color="#241b1c"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10171d" stop-opacity=".35"/><stop offset=".45" stop-color="#10171d" stop-opacity=".3"/><stop offset="1" stop-color="#10171d"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <path fill="url(#far)" d="M0 330l90-70 60 34 110-128 70 84 80-46 120 130 100-60 90 74 110-44 90 40 110-92 80 58 70-110 110 120 90-70 120 92 100-62v640H0z"/>
+  <path fill="url(#mid)" d="M0 440l120-90 80 52 90-34 130 98 120-40 150 84 130 14 120-30 130-82 90 34 120-98 110 84 100-50 110 70v448H0z"/>
+  <path fill="url(#near)" d="M0 560l70-42 90 30 110-34 160 78 180 40 190 22 200-26 170-62 130 16 120-58 100 36 80-20v360H0z"/>
+  <rect width="1600" height="900" fill="url(#fade)"/>
+</svg>

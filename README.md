@@ -1,3 +1,18 @@
 # John Simmon Abastas — Portfolio
 
-Personal portfolio website built with **HTML** and **Tailwind CSS v4**.
+Personal portfolio styled after a Dota 2 player profile. Static **HTML** and **Tailwind CSS v4**, with original SVG artwork.
+
+## Develop
+
+```bash
+npm ci
+npm run dev     # rebuild CSS on change
+npm run build   # write assets/output.css (commit this file)
+```
+
+Open `index.html` in a browser, or serve the folder with any static server.
+
+- `assets/snow.js` adds snow and a wreath from Nov 24 to Jan 6. Add `?snow=1` to preview it.
+- The Playstyle graph is inline SVG in `index.html`. Its shape is self-rated, not measured.
+
+Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation.

@@ -1,61 +1,285 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 @theme {
-    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
-        'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Alegreya Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-caps: 'Alegreya Sans SC', 'Alegreya Sans', ui-sans-serif, sans-serif;
+    --font-title: 'Marcellus', Georgia, serif;
 
-    --color-accent-400: #60a5fa;
-    --color-accent-600: #2563eb;
-    --color-accent-700: #1d4ed8;
+    --color-night: #10171d;
+    --color-slate-hi: #28343e;
+    --color-slate-lo: #1a232b;
+    --color-edge: #40505d;
+    --color-ink: #d3dce2;
+    --color-dim: #a3b1bc;
+    --color-bright: #f4f1e8;
+    --color-gold: #d8bc80;
+    --color-live: #9ccb74;
+    --color-ember: #a33a24;
+    --color-ember-hi: #bb472e;
 }
 
 @layer base {
     html {
-        scroll-padding-top: 5rem;
-        color-scheme: light;
+        color-scheme: dark;
+        scroll-padding-block: 5rem 1rem;
+        background: var(--color-night);
     }
 
-    html.dark {
-        color-scheme: dark;
+    body {
+        @apply font-sans text-ink antialiased;
+        font-size: 1.125rem;
+        line-height: 1.5;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background: var(--color-night) url("./images/backdrop.svg") center top / cover no-repeat;
     }
 
     :focus-visible {
-        outline: 2px solid var(--color-accent-600);
+        outline: 2px solid var(--color-gold);
         outline-offset: 3px;
-        border-radius: 0.25rem;
-    }
-
-    .dark :focus-visible {
-        outline-color: var(--color-accent-400);
     }
 
     ::selection {
-        background-color: #bfdbfe;
-        color: #0f172a;
+        background: var(--color-gold);
+        color: var(--color-night);
     }
 }
 
 @layer components {
-    .link {
-        @apply underline decoration-zinc-300 underline-offset-4 transition-colors hover:decoration-current dark:decoration-zinc-600;
+    /* Top bar */
+    .topbar {
+        @apply sticky top-0 z-40;
+        background: linear-gradient(#26313a, #161e25);
+        border-bottom: 1px solid #000;
+        box-shadow: 0 1px 0 #ffffff14 inset, 0 6px 18px #0006;
     }
 
-    .section-title {
-        @apply mb-6 text-sm font-medium text-zinc-500 dark:text-zinc-400;
+    .topbar a {
+        @apply flex h-14 items-center text-dim transition-colors;
+    }
+
+    .topbar ul a {
+        @apply px-1 text-base min-[375px]:px-2 min-[375px]:text-lg sm:px-4;
+        font-family: var(--font-caps);
+        font-weight: 500;
+    }
+
+    .topbar a:hover {
+        color: var(--color-bright);
+    }
+
+    .topbar ul a:hover {
+        background: linear-gradient(transparent, #d8bc8026);
+        box-shadow: 0 -2px 0 var(--color-gold) inset;
+    }
+
+    /* Panels: a lit top edge and bevelled corners, like the game client */
+    .panel {
+        background: linear-gradient(#28343ef2, #1a232bf5 9rem);
+        border: 1px solid var(--color-edge);
+        border-top-color: #5c6f7d;
+        box-shadow: 0 10px 28px #0005;
+    }
+
+    .panel-title {
+        @apply px-5 pt-4 pb-3 sm:px-6;
+        color: var(--color-gold);
+        font-family: var(--font-caps);
+        font-size: 1.375rem;
+        font-weight: 500;
+        line-height: 1.2;
+    }
+
+    .panel-body {
+        @apply px-5 pb-5 sm:px-6 sm:pb-6;
+    }
+
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 px-4 py-2 font-medium transition-colors;
+        color: var(--color-bright);
+        background: linear-gradient(#3a4955, #2a3640);
+        border: 1px solid #566978;
+    }
+
+    .btn:hover {
+        background: linear-gradient(#475866, #34424d);
+    }
+
+    .btn-main {
+        background: linear-gradient(var(--color-ember-hi), var(--color-ember));
+        border-color: #d9694f;
+    }
+
+    .btn-main:hover {
+        background: linear-gradient(#b8452d, #ab3e27);
+        border-color: #f0917a;
+    }
+
+    @supports (corner-shape: bevel) {
+        .panel {
+            border-radius: 10px;
+            corner-shape: bevel;
+        }
+
+        .btn,
+        .portrait,
+        .skill-tile {
+            border-radius: 6px;
+            corner-shape: bevel;
+        }
+    }
+
+    .link {
+        color: var(--color-gold);
+        text-decoration: underline;
+        text-decoration-color: #d8bc8066;
+        text-underline-offset: 4px;
+    }
+
+    .link:hover {
+        text-decoration-color: currentColor;
+    }
+
+    /* Profile card */
+    .portrait {
+        @apply relative overflow-hidden;
+        border: 2px solid var(--color-gold);
+    }
+
+    /* Showcase */
+    .showcase {
+        @apply relative overflow-hidden;
+    }
+
+    .showcase::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(105deg, transparent 42%, #f4e6c01f 50%, transparent 58%);
+        transform: translateX(-100%);
+        animation: sweep 1.1s 0.5s ease-out both;
+    }
+
+    .stat {
+        @apply flex items-center gap-3 px-5 py-4 sm:px-6;
+    }
+
+    .stat b {
+        color: var(--color-bright);
+        font-family: var(--font-title);
+        font-size: 2.25rem;
+        font-weight: 400;
+        line-height: 1;
+    }
+
+    .stat span {
+        @apply text-base text-dim;
+        line-height: 1.25;
+    }
+
+    /* Match-history rows */
+    .match-row {
+        border-top: 1px solid #0009;
+        box-shadow: 0 1px 0 #ffffff0d inset;
+    }
+
+    .match-row summary {
+        @apply grid cursor-pointer items-center gap-x-4 px-5 py-3 transition-colors sm:px-6;
+        grid-template-columns: 3rem 1fr 1.25rem;
+        list-style: none;
+    }
+
+    .match-row summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .match-row summary:hover,
+    .match-row[open] summary {
+        background: #ffffff0a;
+    }
+
+    .match-row summary:focus-visible {
+        outline-offset: -3px;
+    }
+
+    .match-row .chevron {
+        @apply h-5 w-5 text-dim;
+        transition: transform 0.2s;
+    }
+
+    .match-row[open] .chevron {
+        transform: rotate(180deg);
+    }
+
+    .match-row .when {
+        @apply text-base text-dim;
+        grid-column: 2;
+    }
+
+    @media (width >= 48rem) {
+        .match-row summary {
+            grid-template-columns: 3rem 1fr 11rem 1.25rem;
+        }
+
+        .match-row .when {
+            grid-column: auto;
+            text-align: right;
+        }
+    }
+
+    .match-details {
+        @apply px-5 pt-2 pb-6 sm:pr-6 sm:pl-22;
+    }
+
+    .match-details ul.points {
+        @apply mt-3 max-w-[72ch] list-disc space-y-1.5 pl-5 marker:text-gold;
+    }
+
+    .skill-tile {
+        @apply px-3 py-1;
+        color: var(--color-bright);
+        background: linear-gradient(#33414c, #242f38);
+        border: 1px solid var(--color-edge);
+    }
+
+    /* Playstyle graph: one load animation, growing from the centre */
+    .playstyle .shape {
+        transform-origin: 160px 140px;
+        animation: grow 0.9s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+
+    .reveal {
+        animation: appear 0.5s ease-out both;
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
+@keyframes grow {
+    from { transform: scale(0); }
+}
 
+@keyframes appear {
+    from { opacity: 0; }
+}
+
+@keyframes sweep {
+    to { transform: translateX(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
+        animation: none !important;
+        transition: none !important;
     }
+}
+
+@media (forced-colors: active) {
+    .playstyle .shape { stroke: CanvasText; }
 }
