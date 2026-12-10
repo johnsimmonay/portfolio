@@ -12,10 +12,6 @@
   try { saved = localStorage.getItem("snow"); } catch (e) {}
   var enabled = saved ? saved === "on" : !reduceMotion;
 
-  // Wreath around the profile photo
-  var wreath = document.getElementById("wreath");
-  if (wreath) wreath.removeAttribute("hidden"); // SVG has no .hidden property
-
   // Holiday greeting in the footer
   var note = document.getElementById("holiday-note");
   if (note) note.hidden = false;

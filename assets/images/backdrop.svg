@@ -1,14 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMin slice">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f5a57"/><stop offset=".48" stop-color="#2c3f4d"/><stop offset="1" stop-color="#6a3a2f"/></linearGradient>
-    <linearGradient id="far" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#274a49"/><stop offset=".5" stop-color="#263743"/><stop offset="1" stop-color="#51302b"/></linearGradient>
-    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d3838"/><stop offset=".5" stop-color="#1d2a34"/><stop offset="1" stop-color="#392523"/></linearGradient>
-    <linearGradient id="near" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#152729"/><stop offset=".5" stop-color="#151e26"/><stop offset="1" stop-color="#241b1c"/></linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10171d" stop-opacity=".35"/><stop offset=".45" stop-color="#10171d" stop-opacity=".3"/><stop offset="1" stop-color="#10171d"/></linearGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3a33"/><stop offset=".09" stop-color="#113633"/><stop offset=".19" stop-color="#14304a"/><stop offset=".3" stop-color="#1b335c"/><stop offset=".6" stop-color="#1b2c50"/><stop offset="1" stop-color="#21345a"/></linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#04040b" stop-opacity=".88"/><stop offset=".1" stop-color="#060a18" stop-opacity=".55"/><stop offset=".26" stop-color="#060a18" stop-opacity="0"/><stop offset=".8" stop-color="#060a18" stop-opacity="0"/><stop offset="1" stop-color="#060a18" stop-opacity=".55"/></linearGradient>
+    <filter id="b1" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="-300" y="-300" width="2200" height="1500"><feGaussianBlur stdDeviation="22"/></filter>
+    <radialGradient id="ga"><stop offset="0" stop-color="#1f4272" stop-opacity="0.75"/><stop offset=".35" stop-color="#1f4272" stop-opacity="0.49"/><stop offset=".7" stop-color="#1f4272" stop-opacity="0.14"/><stop offset="1" stop-color="#1f4272" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gb"><stop offset="0" stop-color="#101247" stop-opacity="0.9"/><stop offset=".35" stop-color="#101247" stop-opacity="0.59"/><stop offset=".7" stop-color="#101247" stop-opacity="0.16"/><stop offset="1" stop-color="#101247" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gc"><stop offset="0" stop-color="#27406e" stop-opacity="0.7"/><stop offset=".35" stop-color="#27406e" stop-opacity="0.46"/><stop offset=".7" stop-color="#27406e" stop-opacity="0.13"/><stop offset="1" stop-color="#27406e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gd"><stop offset="0" stop-color="#050409" stop-opacity="0.95"/><stop offset=".35" stop-color="#050409" stop-opacity="0.63"/><stop offset=".7" stop-color="#050409" stop-opacity="0.17"/><stop offset="1" stop-color="#050409" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect width="1600" height="900" fill="url(#sky)"/>
-  <path fill="url(#far)" d="M0 330l90-70 60 34 110-128 70 84 80-46 120 130 100-60 90 74 110-44 90 40 110-92 80 58 70-110 110 120 90-70 120 92 100-62v640H0z"/>
-  <path fill="url(#mid)" d="M0 440l120-90 80 52 90-34 130 98 120-40 150 84 130 14 120-30 130-82 90 34 120-98 110 84 100-50 110 70v448H0z"/>
-  <path fill="url(#near)" d="M0 560l70-42 90 30 110-34 160 78 180 40 190 22 200-26 170-62 130 16 120-58 100 36 80-20v360H0z"/>
-  <rect width="1600" height="900" fill="url(#fade)"/>
+  <rect width="1600" height="900" fill="url(#v)"/>
+  <g filter="url(#b1)">
+    <path d="M640-40h170L690 190H590z" fill="#3c5a2c" opacity=".75"/>
+    <path d="M840-40h70L800 170h-50z" fill="#4d6a35" opacity=".5"/>
+    <path d="M1010-40h120L960 210h-60z" fill="#1d5a45" opacity=".6"/>
+    <path d="M1240-40h90L1150 230h-50z" fill="#2c5a3c" opacity=".45"/>
+    <path d="M300-40h90L350 140h-70z" fill="#1a5248" opacity=".6"/>
+  </g>
+  <ellipse cx="760" cy="290" rx="620" ry="230" fill="url(#ga)"/>
+  <ellipse cx="40" cy="340" rx="420" ry="260" fill="url(#gb)"/>
+  <ellipse cx="1180" cy="640" rx="600" ry="400" fill="url(#gc)"/>
+  <ellipse cx="60" cy="780" rx="640" ry="480" fill="url(#gd)"/>
+  <rect width="1600" height="900" fill="url(#l)"/>
 </svg>
