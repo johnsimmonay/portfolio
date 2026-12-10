@@ -75,21 +75,20 @@
           <div class="mt-6 grid gap-1 sm:mt-10 lg:grid-cols-[1.05fr_1fr]">
             <!-- User feed -->
             <div class="panel p-5 sm:p-7">
-              <h2 class="panel-label">User feed</h2>
-              <p class="mt-4 item-title">Backend Developer</p>
+              <h2 class="item-title">Backend Developer</h2>
               <p class="mt-4 max-w-[58ch]">
                 I build APIs and the systems behind them: data models, auth,
                 caching, background jobs, tests and deployment.
               </p>
               <p class="mt-4 max-w-[58ch]">
+                I'm still developing my skills and continuously learning, and
                 I'm looking for my first full-time role as a junior backend or
                 full-stack developer.
               </p>
               <div id="education" class="mt-8 border-t border-white/15 pt-6">
-                <h3 class="panel-label">Education</h3>
-                <p class="mt-4 item-title">BS Computer Science</p>
-                <p>Laguna State Polytechnic University, 2022 – 2026</p>
-                <p class="mt-3 text-dim">
+                <h2 class="item-title">BS Computer Science</h2>
+                <p>Laguna State Polytechnic University, <span class="whitespace-nowrap">2022 – 2026</span></p>
+                <p class="mt-3 text-balance text-dim">
                   Coursework: Software Engineering, Artificial Intelligence,
                   Operating Systems
                 </p>
@@ -117,7 +116,7 @@
                 <p class="mt-2 flex flex-wrap items-center justify-between gap-x-4 text-dim">
                   <span>Self-rated focus, not a test score</span>
                   <span class="flex items-center gap-1.5 font-medium text-bright" aria-hidden="true"
-                    ><svg viewBox="0 0 10 10" class="h-2.5 w-2.5"><circle cx="5" cy="5" r="5" fill="#ff9a4d"/></svg>John Simmon</span
+                    ><svg viewBox="0 0 10 10" class="h-2.5 w-2.5"><circle cx="5" cy="5" r="5" fill="#ff9a4d"/></svg>johnsimmonay</span
                   >
                 </p>
               </div>
@@ -134,26 +133,28 @@
       <section id="experience" aria-labelledby="experience-title" class="layer">
         <div>
           <h2 id="experience-title" class="section-title">Experience</h2>
-          <article class="mt-6 grid gap-x-10 gap-y-4 border-t border-white/20 pt-6 md:grid-cols-[16rem_1fr]">
-            <div>
-              <h3 class="item-title">Frontend Developer Intern</h3>
-              <p>SupSoft Tech, remote</p>
-              <p class="text-dim">Jan – Apr 2026</p>
-              <p class="mt-3 text-dim">React, JavaScript, Tailwind CSS</p>
+          <article class="mt-6 border-t border-white/20 pt-6">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-6">
+              <h3 class="item-title">Frontend Developer Intern · <span class="whitespace-nowrap">SupSoft Tech</span></h3>
+              <p class="text-dim">Jan – Apr 2026 · Remote</p>
             </div>
-            <div>
-              <p class="max-w-[75ch] text-bright">
-                Built the frontend of Inturn, an intern management web app, in
-                a team of four using feature branches and pull requests.
-              </p>
-              <ul class="points mt-4">
-                <li>Built 9 responsive admin pages in React and Tailwind CSS.</li>
-                <li>Built the shared components those pages use: data table, pagination, modals, confirm dialogs and toasts.</li>
-                <li>Wrote a reusable form validation hook that catches bad input on 7 admin forms.</li>
-                <li>Set up role-based routing, so admins and interns each land on their own dashboard.</li>
-                <li>Added light and dark themes that remember each user's choice.</li>
-              </ul>
-            </div>
+            <p class="mt-3">
+              Built the frontend of <span class="text-bright">Inturn</span>, an
+              intern management web app, in a team of four using feature
+              branches and pull requests.
+            </p>
+            <ul class="points mt-4">
+              <li>Built 9 responsive admin pages in React and Tailwind CSS.</li>
+              <li>Built the shared components those pages use: data table, pagination, modals, confirm dialogs and toasts.</li>
+              <li>Wrote a reusable form validation hook that catches bad input on 7 admin forms.</li>
+              <li>Set up role-based routing, so admins and interns each land on their own dashboard.</li>
+              <li>Added light and dark themes that remember each user's choice.</li>
+            </ul>
+            <ul class="mt-5 flex flex-wrap gap-x-4 text-dim" aria-label="Tools used">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>Tailwind CSS</li>
+            </ul>
           </article>
         </div>
       </section>
@@ -170,7 +171,7 @@
             </div>
             <details class="match" open>
               <summary class="cols">
-                <svg aria-hidden="true" focusable="false" viewBox="0 0 64 36" class="h-9 w-16"><path d="M0 0h64v36H0z" fill="#145d66"/><path d="M0 0h64L20 36H0z" fill="#1b737d"/><path d="M15 5h34v26H15z" fill="#eef1f3"/><path d="M26 11h18M26 18h14M26 25h16" stroke="#12343c" stroke-width="2"/><path d="M19 11h3M19 18h3" stroke="#3f8f3a" stroke-width="3"/><path d="M19 25h3" stroke="#ff9a4d" stroke-width="3"/></svg>
+                <img src="./assets/images/jobtrail-icon.svg" alt="" width="48" height="48" class="h-12 w-12 rounded-[22%] object-cover" />
                 <h3 class="item-title">JobTrail</h3>
                 <span class="cell font-medium text-win">Live</span>
                 <span class="cell">Oct 2026 – present</span>
@@ -198,7 +199,7 @@
             </details>
             <details class="match">
               <summary class="cols">
-                <svg aria-hidden="true" focusable="false" viewBox="0 0 64 36" class="h-9 w-16"><path d="M0 0h64v36H0z" fill="#5d3a2a"/><path d="M0 0h64L20 36H0z" fill="#7a4a30"/><path d="M23 5h18v26H23z" fill="#eef1f3"/><path d="M26 10h12M26 14h8M26 23h12M26 27h6" stroke="#3a2a22" stroke-width="1.5"/><path d="M14 18.500h36" stroke="#ff9a4d" stroke-width="2"/></svg>
+                <img src="./assets/images/mobile_app.png" alt="" width="48" height="48" class="h-12 w-12 rounded-[22%] object-cover" />
                 <h3 class="item-title">LabelCheck</h3>
                 <span class="cell font-medium text-win">Completed</span>
                 <span class="cell">Dec 2025</span>
